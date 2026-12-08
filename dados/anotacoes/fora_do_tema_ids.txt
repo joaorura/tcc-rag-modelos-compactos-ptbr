@@ -1,0 +1,11 @@
+# id;categoria das 10 amostras sem relação com o conteúdo técnico (anotação manual)
+30;fora-dominio
+31;fora-dominio
+82;rodape
+86;fora-dominio
+91;rodape
+97;fora-dominio
+108;rodape
+109;fora-dominio
+119;rodape
+122;rodape
