@@ -1,0 +1,10 @@
+# Ambiente de análise (recálculo dos números, tabelas e figuras). Congelado na montagem do repositório,
+# em Python 3.12. Não é o ambiente das rodadas do experimento (ver pipeline/requirements/).
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+langdetect==1.0.9
+matplotlib==3.11.2
+seaborn==0.13.2
+typer==0.29.3
+pytest==9.2.0
