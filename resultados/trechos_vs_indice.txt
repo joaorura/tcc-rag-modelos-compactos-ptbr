@@ -1,0 +1,7 @@
+nós do índice de referência (persist/): 82
+  GPT-4o-mini        trechos distintos  48, idênticos a nós do índice: 48
+  Llama 3.2 3B       trechos distintos  49, idênticos a nós do índice: 45
+  Mixtral 8x7B       trechos distintos  49, idênticos a nós do índice: 45
+  DeepSeek-R1 8B     trechos distintos  49, idênticos a nós do índice: 45
+  Llama 3.2 1B       trechos distintos  49, idênticos a nós do índice: 45
+  DeepSeek-R1 1.5B   trechos distintos  49, idênticos a nós do índice: 45

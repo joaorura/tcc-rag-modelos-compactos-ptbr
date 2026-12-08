@@ -1,0 +1,517 @@
+{
+ "referencias_sem_resposta": {
+  "candidatas": [
+   14,
+   15,
+   16,
+   28,
+   30,
+   31,
+   77,
+   93,
+   96,
+   101,
+   107,
+   113,
+   127,
+   129,
+   131
+  ],
+  "substantivas": [
+   14,
+   15
+  ],
+  "amostras": [
+   16,
+   28,
+   30,
+   31,
+   77,
+   93,
+   96,
+   101,
+   107,
+   113,
+   127,
+   129,
+   131
+  ],
+  "n": 13
+ },
+ "contextos_cortados": {
+  "total": 46,
+  "minuscula": 38,
+  "hifen": 4,
+  "maiuscula": 4,
+  "contextos_distintos": 27,
+  "palavras_coladas_excluidas": 6,
+  "nao_localizados": 32,
+  "amostras": [
+   2,
+   3,
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   71,
+   74,
+   76,
+   77,
+   80,
+   81,
+   85,
+   87,
+   92,
+   93,
+   94,
+   95,
+   96,
+   99,
+   101,
+   103,
+   110,
+   111,
+   112,
+   113,
+   114,
+   116,
+   117,
+   120,
+   125,
+   126,
+   127,
+   128,
+   130,
+   131
+  ],
+  "heuristica_minuscula": 41
+ },
+ "idioma": {
+  "gpt": {
+   "n": 132,
+   "palavras": {
+    "pt": 132
+   },
+   "concordam": 132,
+   "divergencias": []
+  },
+  "l3b": {
+   "n": 132,
+   "palavras": {
+    "pt": 131,
+    "en": 1
+   },
+   "concordam": 132,
+   "divergencias": []
+  },
+  "mix": {
+   "n": 132,
+   "palavras": {
+    "en": 126,
+    "pt": 6
+   },
+   "concordam": 132,
+   "divergencias": []
+  },
+  "ds8": {
+   "n": 132,
+   "palavras": {
+    "pt": 125,
+    "en": 7
+   },
+   "concordam": 132,
+   "divergencias": []
+  },
+  "l1b": {
+   "n": 132,
+   "palavras": {
+    "pt": 132
+   },
+   "concordam": 132,
+   "divergencias": []
+  },
+  "ds15": {
+   "n": 132,
+   "palavras": {
+    "en": 108,
+    "pt": 22,
+    "mista": 1,
+    "es": 1
+   },
+   "concordam": 130,
+   "divergencias": [
+    [
+     97,
+     "mista",
+     "outro"
+    ],
+    [
+     131,
+     "es",
+     "outro"
+    ]
+   ]
+  }
+ },
+ "configuracao": {
+  "lotes": {
+   "deepseek-r1-1.5b": [
+    {
+     "lote": 1,
+     "linhas": 26,
+     "commit_adicao": "0d47045",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "8",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 2,
+     "linhas": 26,
+     "commit_adicao": "0d47045",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "8",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 3,
+     "linhas": 27,
+     "commit_adicao": "0d47045",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "8",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 4,
+     "linhas": 26,
+     "commit_adicao": "0d47045",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "8",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 5,
+     "linhas": 27,
+     "commit_adicao": "0d47045",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "8",
+      "index_csv": "5",
+      "fatia": null
+     }
+    }
+   ],
+   "deepseek-r1-8b": [
+    {
+     "lote": 1,
+     "linhas": 26,
+     "commit_adicao": "021ff39",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "1",
+      "index_csv": "3",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 2,
+     "linhas": 26,
+     "commit_adicao": "021ff39",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "1",
+      "index_csv": "3",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 3,
+     "linhas": 27,
+     "commit_adicao": "5ead925",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "2",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 4,
+     "linhas": 26,
+     "commit_adicao": "5ead925",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "2",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 5,
+     "linhas": 27,
+     "commit_adicao": "5ead925",
+     "notebook_na_adicao": {
+      "timeout": "600",
+      "max_workers": "2",
+      "index_csv": "5",
+      "fatia": null
+     }
+    }
+   ],
+   "gpt4omini": [
+    {
+     "lote": 1,
+     "linhas": 44,
+     "commit_adicao": "20dc40b",
+     "notebook_na_adicao": {
+      "timeout": "2400",
+      "max_workers": null,
+      "index_csv": null,
+      "fatia": null
+     }
+    },
+    {
+     "lote": 2,
+     "linhas": 44,
+     "commit_adicao": "0015237",
+     "notebook_na_adicao": {
+      "timeout": "2400",
+      "max_workers": null,
+      "index_csv": null,
+      "fatia": null
+     }
+    },
+    {
+     "lote": 3,
+     "linhas": 44,
+     "commit_adicao": "a91ed19",
+     "notebook_na_adicao": {
+      "timeout": "2400",
+      "max_workers": null,
+      "index_csv": null,
+      "fatia": null
+     }
+    }
+   ],
+   "llama3.2_1b": [
+    {
+     "lote": 1,
+     "linhas": 26,
+     "commit_adicao": "609fa1e",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "4",
+      "fatia": "104:105"
+     }
+    },
+    {
+     "lote": 2,
+     "linhas": 26,
+     "commit_adicao": "609fa1e",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "4",
+      "fatia": "104:105"
+     }
+    },
+    {
+     "lote": 3,
+     "linhas": 27,
+     "commit_adicao": "609fa1e",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "4",
+      "fatia": "104:105"
+     }
+    },
+    {
+     "lote": 4,
+     "linhas": 25,
+     "commit_adicao": "609fa1e",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "4",
+      "fatia": "104:105"
+     }
+    },
+    {
+     "lote": 5,
+     "linhas": 27,
+     "commit_adicao": "609fa1e",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "4",
+      "fatia": "104:105"
+     }
+    },
+    {
+     "lote": 6,
+     "linhas": 1,
+     "commit_adicao": "609fa1e",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "4",
+      "fatia": "104:105"
+     }
+    }
+   ],
+   "mixtral-8x7b-instruct": [
+    {
+     "lote": 1,
+     "linhas": 26,
+     "commit_adicao": "f52bf7f",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "2",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 2,
+     "linhas": 26,
+     "commit_adicao": "90aa55b",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 3,
+     "linhas": 27,
+     "commit_adicao": "90aa55b",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 4,
+     "linhas": 26,
+     "commit_adicao": "90aa55b",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "5",
+      "fatia": null
+     }
+    },
+    {
+     "lote": 5,
+     "linhas": 27,
+     "commit_adicao": "90aa55b",
+     "notebook_na_adicao": {
+      "timeout": "300",
+      "max_workers": "1",
+      "index_csv": "5",
+      "fatia": null
+     }
+    }
+   ]
+  },
+  "notebook": {
+   "20dc40b": {
+    "timeout": "2400",
+    "max_workers": null,
+    "index_csv": null,
+    "fatia": null
+   },
+   "0015237": {
+    "timeout": "2400",
+    "max_workers": null,
+    "index_csv": null,
+    "fatia": null
+   },
+   "a91ed19": {
+    "timeout": "2400",
+    "max_workers": null,
+    "index_csv": null,
+    "fatia": null
+   },
+   "4253687": {
+    "timeout": "300",
+    "max_workers": "1",
+    "index_csv": "1",
+    "fatia": null
+   },
+   "609fa1e": {
+    "timeout": "300",
+    "max_workers": "1",
+    "index_csv": "4",
+    "fatia": "104:105"
+   },
+   "f52bf7f": {
+    "timeout": "300",
+    "max_workers": "1",
+    "index_csv": "2",
+    "fatia": null
+   },
+   "90aa55b": {
+    "timeout": "300",
+    "max_workers": "1",
+    "index_csv": "5",
+    "fatia": null
+   },
+   "021ff39": {
+    "timeout": "600",
+    "max_workers": "1",
+    "index_csv": "3",
+    "fatia": null
+   },
+   "5ead925": {
+    "timeout": "600",
+    "max_workers": "2",
+    "index_csv": "5",
+    "fatia": null
+   },
+   "0d47045": {
+    "timeout": "600",
+    "max_workers": "8",
+    "index_csv": "5",
+    "fatia": null
+   },
+   "7f22ef7": {
+    "timeout": "600",
+    "max_workers": "8",
+    "index_csv": "5",
+    "fatia": null
+   }
+  }
+ },
+ "tempo": {
+  "commits_examinados": 22,
+  "barras_com_tempo": [],
+  "colunas_de_tempo_no_csv": []
+ }
+}

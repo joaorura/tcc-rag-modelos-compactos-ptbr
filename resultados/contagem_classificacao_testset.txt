@@ -1,0 +1,6 @@
+amostras: 132 ({'abstrata': 36, 'comparativa': 32, 'específica': 64}); perguntas distintas: 128; perguntas que aparecem duas vezes: 4
+sem ponto de interrogação: 16
+com erro de grafia (anotação manual): 30: [7, 9, 12, 13, 14, 20, 23, 24, 28, 29, 31, 33, 37, 45, 52, 56, 58, 64, 65, 66, 67, 69, 77, 95, 96, 111, 113, 114, 115, 125]
+sem relação com o conteúdo técnico: 10 (fora do domínio 5: [30, 31, 86, 97, 109]; rodapé 5: [82, 91, 108, 119, 122])
+contextos: todos < 60 caracteres 33; soma < 60 27; primeiro em minúscula 41; critério amplo (soma < 60 ou minúscula) 56
+comparativas: 32; grupos de contextos idênticos [18, 14]; citam relatórios ou fabricantes 23

@@ -1,0 +1,23 @@
+dados: dados | amostras: 132 | perguntas distintas: 128 | semente 1, 10000 reamostragens
+
+Zeros da relevância da resposta por modelo:
+  GPT-4o-mini         10 de 132 (7.6%)
+  Llama 3.2 3B        13 de 132 (9.8%)
+  Mixtral 8x7B        23 de 132 (17.4%)
+  DeepSeek-R1 8B      22 de 132 (16.7%)
+  Llama 3.2 1B         9 de 132 (6.8%)
+  DeepSeek-R1 1.5B    30 de 132 (22.7%)
+
+Diferença para o GPT-4o-mini (modelo - GPT-4o-mini), IC 95% por bootstrap pareado por pergunta:
+  Llama 3.2 3B       todas (n=132): -0.021 [-0.070, +0.026]
+  Mixtral 8x7B       todas (n=132): -0.118 [-0.167, -0.071]
+  DeepSeek-R1 8B     todas (n=132): -0.021 [-0.079, +0.035]
+  Llama 3.2 1B       todas (n=132): +0.021 [-0.028, +0.070]
+  DeepSeek-R1 1.5B   todas (n=132): -0.127 [-0.190, -0.065]
+
+Só amostras com os dois valores > 0:
+  Llama 3.2 3B       n=115: -0.005 [-0.035, +0.022] (inclui 0)
+  Mixtral 8x7B       n=108: -0.045 [-0.073, -0.017] (exclui 0)
+  DeepSeek-R1 8B     n=105: +0.059 [+0.041, +0.078] (exclui 0)
+  Llama 3.2 1B       n=115: +0.010 [-0.015, +0.035] (inclui 0)
+  DeepSeek-R1 1.5B   n= 97: -0.007 [-0.030, +0.015] (inclui 0)
