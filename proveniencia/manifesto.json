@@ -1,0 +1,3089 @@
+{
+ "versao": 1,
+ "congelamento": {
+  "rag_eval": "4b6ebf4f2d32852b506533d9e677434454135506",
+  "tcc": "89d15f272188bc9f9aaf131b151694e661b862ed"
+ },
+ "evaluate_versoes": [
+  {
+   "commit": "742372c",
+   "data": "2025-02-02_2256",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-02-02_2256_742372c.ipynb",
+   "sha256": "0861c567a87da15fbe91623a58acfa3cc6caba78ff73aca6d54fc763318b3b4c"
+  },
+  {
+   "commit": "0d47045",
+   "data": "2025-02-02_2245",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-02-02_2245_0d47045.ipynb",
+   "sha256": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b"
+  },
+  {
+   "commit": "5ead925",
+   "data": "2025-02-02_1657",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-02-02_1657_5ead925.ipynb",
+   "sha256": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e"
+  },
+  {
+   "commit": "021ff39",
+   "data": "2025-01-28_1124",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-01-28_1124_021ff39.ipynb",
+   "sha256": "2f8a4329de6b0ffe954376505054f080232482c1d22a38d87f229e9b0beb54be"
+  },
+  {
+   "commit": "90aa55b",
+   "data": "2025-01-23_2256",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-01-23_2256_90aa55b.ipynb",
+   "sha256": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca"
+  },
+  {
+   "commit": "f52bf7f",
+   "data": "2025-01-23_1721",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1721_f52bf7f.ipynb",
+   "sha256": "91c4b78b0bd0e66fe8fa9af9a52ed1c3b5479d2606c338f6379a96bb75d5a41d"
+  },
+  {
+   "commit": "609fa1e",
+   "data": "2025-01-23_1336",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1336_609fa1e.ipynb",
+   "sha256": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872"
+  },
+  {
+   "commit": "4253687",
+   "data": "2025-01-17_1135",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-01-17_1135_4253687.ipynb",
+   "sha256": "b1a5958916e264f110e3b4cf736557e7f758ee2b69c3e0667f15906c79101dfb"
+  },
+  {
+   "commit": "5689c6d",
+   "data": "2025-01-10_1721",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2025-01-10_1721_5689c6d.ipynb",
+   "sha256": "eb9044acc3ae94184c6938f3afba151d44da7e2dc2aa7a0659caeba02d86387f"
+  },
+  {
+   "commit": "901b490",
+   "data": "2024-11-03_1617",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-11-03_1617_901b490.ipynb",
+   "sha256": "55bd826503a1fafdc4f44335c8428605187b3799915d62985a143d826b93fc79"
+  },
+  {
+   "commit": "a91ed19",
+   "data": "2024-11-03_1550",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-11-03_1550_a91ed19.ipynb",
+   "sha256": "1d20d0243bdb3aad72fdaea4ce6dad24e82e5db51ea2fca0cf1fd7468cf85212"
+  },
+  {
+   "commit": "0015237",
+   "data": "2024-11-01_1153",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-11-01_1153_0015237.ipynb",
+   "sha256": "1aa656f097179efe54f893c473af6c479ce923208ebde12dfad23788b3440554"
+  },
+  {
+   "commit": "20dc40b",
+   "data": "2024-10-31_1526",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-31_1526_20dc40b.ipynb",
+   "sha256": "4097e897aaad243f04a4a05b6b6d005f190031c138a7e6d07d1dbccd7c021f53"
+  },
+  {
+   "commit": "50b0cf2",
+   "data": "2024-10-29_2121",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-29_2121_50b0cf2.ipynb",
+   "sha256": "a751056cb172bb6ccec2c4950f5e4d4a30ded6ef0239f4ad5834714dfce6e9c8"
+  },
+  {
+   "commit": "5cc9c97",
+   "data": "2024-10-29_1838",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-29_1838_5cc9c97.ipynb",
+   "sha256": "417e8ecff55a78ca163cf57cf1156acfca37e8e11b6a79b71f69e78f2f45b4ce"
+  },
+  {
+   "commit": "50d572b",
+   "data": "2024-10-23_2033",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-23_2033_50d572b.ipynb",
+   "sha256": "e685719a8aaad21b7569da76c4d8c8fe6dde7b8da65a31ef7004e15eb1ab71d2"
+  },
+  {
+   "commit": "5bc35e9",
+   "data": "2024-10-12_2215",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-12_2215_5bc35e9.ipynb",
+   "sha256": "bda6400e626781915b831f116ed48bf9958908eeaba015421ae62f819a6e7038"
+  },
+  {
+   "commit": "8bb45a5",
+   "data": "2024-10-11_2314",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-11_2314_8bb45a5.ipynb",
+   "sha256": "74243be6ba53d728a8712630123a21006cb461804bdbd1a247295f08164dd380"
+  },
+  {
+   "commit": "e743212",
+   "data": "2024-10-10_1923",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-10_1923_e743212.ipynb",
+   "sha256": "6a0531a9962c3a041711d5076e93f75af9f2584739f82b89dcbaf550ddb56cea"
+  },
+  {
+   "commit": "5c641df",
+   "data": "2024-10-09_0826",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-09_0826_5c641df.ipynb",
+   "sha256": "746bf322d8abda970f689400d8f35f13e4fca2b95866d50e01c144fa1993b018"
+  },
+  {
+   "commit": "064937f",
+   "data": "2024-10-03_1806",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-03_1806_064937f.ipynb",
+   "sha256": "d9bd4cb2d07f8118e9787b2952ac1c861caa3204da310b78a23765fb6cbbf2cf"
+  },
+  {
+   "commit": "5c432ee",
+   "data": "2024-10-02_1808",
+   "arquivo": "proveniencia/evaluate_todas_as_versoes/2024-10-02_1808_5c432ee.ipynb",
+   "sha256": "d6d245749f11560ac35bd1cc059771bd225e3ed89c381760acad268db5dd0b1b"
+  }
+ ],
+ "evaluate_por_commit": {
+  "0015237": "proveniencia/evaluate_todas_as_versoes/2024-11-01_1153_0015237.ipynb",
+  "021ff39": "proveniencia/evaluate_todas_as_versoes/2025-01-28_1124_021ff39.ipynb",
+  "0d47045": "proveniencia/evaluate_todas_as_versoes/2025-02-02_2245_0d47045.ipynb",
+  "20dc40b": "proveniencia/evaluate_todas_as_versoes/2024-10-31_1526_20dc40b.ipynb",
+  "4253687": "proveniencia/evaluate_todas_as_versoes/2025-01-17_1135_4253687.ipynb",
+  "437046d": "proveniencia/evaluate_todas_as_versoes/2025-01-23_2256_90aa55b.ipynb",
+  "5cc9c97": "proveniencia/evaluate_todas_as_versoes/2024-10-29_1838_5cc9c97.ipynb",
+  "5ead925": "proveniencia/evaluate_todas_as_versoes/2025-02-02_1657_5ead925.ipynb",
+  "609fa1e": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1336_609fa1e.ipynb",
+  "7c1b265": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1336_609fa1e.ipynb",
+  "7f22ef7": "proveniencia/evaluate_todas_as_versoes/2025-02-02_2245_0d47045.ipynb",
+  "901b490": "proveniencia/evaluate_todas_as_versoes/2024-11-03_1617_901b490.ipynb",
+  "90aa55b": "proveniencia/evaluate_todas_as_versoes/2025-01-23_2256_90aa55b.ipynb",
+  "a91ed19": "proveniencia/evaluate_todas_as_versoes/2024-11-03_1550_a91ed19.ipynb",
+  "dff3232": "proveniencia/evaluate_todas_as_versoes/2025-02-02_1657_5ead925.ipynb",
+  "f52bf7f": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1721_f52bf7f.ipynb"
+ },
+ "parciais": [
+  {
+   "nome": "result_gpt4omini_deepseek-r1-1.5b_1.csv",
+   "arquivo": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_1.csv",
+   "ultimo_commit": "0d47045",
+   "commit_adicao": "0d47045",
+   "sha256": "2ee8f0d6aed2df7405698dda3ccb2d62a2fa0238c1bf79ce2034b1849ea9ff5d"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-1.5b_2.csv",
+   "arquivo": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_2.csv",
+   "ultimo_commit": "0d47045",
+   "commit_adicao": "0d47045",
+   "sha256": "114fe1cd27863158c6e072a4455235bad5476292788238fd55f0789bfe742f26"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-1.5b_3.csv",
+   "arquivo": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_3.csv",
+   "ultimo_commit": "0d47045",
+   "commit_adicao": "0d47045",
+   "sha256": "6ec6a8a2e21802de8bee5352d47ad062c95845cca7666a214e764ffbbebcbf4b"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-1.5b_4.csv",
+   "arquivo": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_4.csv",
+   "ultimo_commit": "0d47045",
+   "commit_adicao": "0d47045",
+   "sha256": "f8a5cf2cafc95c35a0dafde2aead970cb5714262251f91b672f841c84d143192"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-1.5b_5.csv",
+   "arquivo": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_5.csv",
+   "ultimo_commit": "0d47045",
+   "commit_adicao": "0d47045",
+   "sha256": "da558282b2213fc6a71b44fd68944123c6d7c90d2388ccb4f18e1f8cfa6e08a2"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-8b_1.csv",
+   "arquivo": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_1.csv",
+   "ultimo_commit": "021ff39",
+   "commit_adicao": "021ff39",
+   "sha256": "3f85cd61bb95bb4c6843c63e62fdb5c40630cb3492455f2440022ef283600c21"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-8b_2.csv",
+   "arquivo": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_2.csv",
+   "ultimo_commit": "021ff39",
+   "commit_adicao": "021ff39",
+   "sha256": "54a5eec830a4f89c593c8434a192b2287b3ffafffbbbb98e0d1848a0153dffb6"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-8b_3.csv",
+   "arquivo": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_3.csv",
+   "ultimo_commit": "5ead925",
+   "commit_adicao": "5ead925",
+   "sha256": "d9047aad519d15154f44d22acae6da90ac6511989807fb6446abb43c28cfd479"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-8b_4.csv",
+   "arquivo": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_4.csv",
+   "ultimo_commit": "5ead925",
+   "commit_adicao": "5ead925",
+   "sha256": "1ace56bdf986bdd12d8f3b171b97c88919864f0e26a06e47dc9387aa0e186cf6"
+  },
+  {
+   "nome": "result_gpt4omini_deepseek-r1-8b_5.csv",
+   "arquivo": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_5.csv",
+   "ultimo_commit": "5ead925",
+   "commit_adicao": "5ead925",
+   "sha256": "0df5967ed0c05816785370ac19ff7b8372f1826a7f76165ec654d95a7aef8b13"
+  },
+  {
+   "nome": "result_gpt4omini_gpt4omini_1.csv",
+   "arquivo": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/parciais/result_gpt4omini_gpt4omini_1.csv",
+   "ultimo_commit": "20dc40b",
+   "commit_adicao": "20dc40b",
+   "sha256": "fee66aedf587df44e090f556f9ceba373345c058860aee81b4281091b5117c6d"
+  },
+  {
+   "nome": "result_gpt4omini_gpt4omini_2.csv",
+   "arquivo": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/parciais/result_gpt4omini_gpt4omini_2.csv",
+   "ultimo_commit": "0015237",
+   "commit_adicao": "0015237",
+   "sha256": "5b41f329b4616257d1dea973871703066187fff56d18f75a0eae7cfc08bc3f40"
+  },
+  {
+   "nome": "result_gpt4omini_gpt4omini_3.csv",
+   "arquivo": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/parciais/result_gpt4omini_gpt4omini_3.csv",
+   "ultimo_commit": "a91ed19",
+   "commit_adicao": "a91ed19",
+   "sha256": "623c7c7876b6e40e19c6b0d5f2cab183f5aea913e956c98b66d5a6190b97be44"
+  },
+  {
+   "nome": "result_gpt4omini_llama3.2_1b_1.csv",
+   "arquivo": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_1.csv",
+   "ultimo_commit": "609fa1e",
+   "commit_adicao": "609fa1e",
+   "sha256": "3109365d87a8931ac40f0616a583c7bb4671513ced3c007d009ee6b9615d9978"
+  },
+  {
+   "nome": "result_gpt4omini_llama3.2_1b_2.csv",
+   "arquivo": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_2.csv",
+   "ultimo_commit": "609fa1e",
+   "commit_adicao": "609fa1e",
+   "sha256": "c8d8bff93760cf9c8a7ef730ecf6b52be762291429c4806b376375f05299b762"
+  },
+  {
+   "nome": "result_gpt4omini_llama3.2_1b_3.csv",
+   "arquivo": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_3.csv",
+   "ultimo_commit": "609fa1e",
+   "commit_adicao": "609fa1e",
+   "sha256": "0032fbf7bbeb22b9bec7dd59510eaeb505188e5c0d06240d05d6cbacd6c91f6f"
+  },
+  {
+   "nome": "result_gpt4omini_llama3.2_1b_4.csv",
+   "arquivo": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_4.csv",
+   "ultimo_commit": "609fa1e",
+   "commit_adicao": "609fa1e",
+   "sha256": "c80f1cff138816763d3795e1db8325db18db94e04e147d4a7f4e92b19cf33704"
+  },
+  {
+   "nome": "result_gpt4omini_llama3.2_1b_5.csv",
+   "arquivo": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_5.csv",
+   "ultimo_commit": "609fa1e",
+   "commit_adicao": "609fa1e",
+   "sha256": "3656973451c101c28382c3eb5e0517ecc7c9f805bc39d151d7900a5180286edf"
+  },
+  {
+   "nome": "result_gpt4omini_llama3.2_1b_6.csv",
+   "arquivo": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_6.csv",
+   "ultimo_commit": "609fa1e",
+   "commit_adicao": "609fa1e",
+   "sha256": "8a463ad0a24f10a20828c4b1cefb1cfeb5ed64a5c100ec22e57a2c9f5dc77deb"
+  },
+  {
+   "nome": "result_gpt4omini_mixtral-8x7b-instruct_1.csv",
+   "arquivo": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_1.csv",
+   "ultimo_commit": "f52bf7f",
+   "commit_adicao": "f52bf7f",
+   "sha256": "1100c10f6a838d8145bd658f21304a6615ddf401573095cce9de7d6c55620fbf"
+  },
+  {
+   "nome": "result_gpt4omini_mixtral-8x7b-instruct_2.csv",
+   "arquivo": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_2.csv",
+   "ultimo_commit": "90aa55b",
+   "commit_adicao": "90aa55b",
+   "sha256": "dd5854713b43c1e7ce71abef8944cbf4ca32e907c9ee6290df26a0894a191251"
+  },
+  {
+   "nome": "result_gpt4omini_mixtral-8x7b-instruct_3.csv",
+   "arquivo": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_3.csv",
+   "ultimo_commit": "90aa55b",
+   "commit_adicao": "90aa55b",
+   "sha256": "d57df803d2fd72cf23a96201718cfba637e445acad3369c2026d73992acdfcb1"
+  },
+  {
+   "nome": "result_gpt4omini_mixtral-8x7b-instruct_4.csv",
+   "arquivo": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_4.csv",
+   "ultimo_commit": "90aa55b",
+   "commit_adicao": "90aa55b",
+   "sha256": "e79f28ab19c98376c563385d9cd9fc929667458a719a43b7644022d2b0fc36f8"
+  },
+  {
+   "nome": "result_gpt4omini_mixtral-8x7b-instruct_5.csv",
+   "arquivo": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_5.csv",
+   "ultimo_commit": "90aa55b",
+   "commit_adicao": "90aa55b",
+   "sha256": "9b6c3e256ad38885489dd3955de9e218b333446f617b80801f9d6317abce7b44"
+  }
+ ],
+ "commits": {
+  "5cc9c97": {
+   "data": "2024-10-29",
+   "data_completa": "2024-10-29 18:38:41 -0300",
+   "rodada": "01-geracao-testset_2024-10-29",
+   "pasta": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97",
+   "assunto": "up"
+  },
+  "20dc40b": {
+   "data": "2024-10-31",
+   "data_completa": "2024-10-31 15:26:43 -0300",
+   "rodada": "02-gpt4omini_2024-10-31_a_2024-11-03",
+   "pasta": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b",
+   "assunto": "up"
+  },
+  "0015237": {
+   "data": "2024-11-01",
+   "data_completa": "2024-11-01 11:53:13 -0300",
+   "rodada": "02-gpt4omini_2024-10-31_a_2024-11-03",
+   "pasta": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237",
+   "assunto": "up"
+  },
+  "a91ed19": {
+   "data": "2024-11-03",
+   "data_completa": "2024-11-03 15:50:12 -0300",
+   "rodada": "02-gpt4omini_2024-10-31_a_2024-11-03",
+   "pasta": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19",
+   "assunto": "up"
+  },
+  "901b490": {
+   "data": "2024-11-03",
+   "data_completa": "2024-11-03 16:17:42 -0300",
+   "rodada": "02-gpt4omini_2024-10-31_a_2024-11-03",
+   "pasta": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490",
+   "assunto": "up"
+  },
+  "4253687": {
+   "data": "2025-01-17",
+   "data_completa": "2025-01-17 11:35:42 -0300",
+   "rodada": "03-llama3.2-3b_2025-01-17",
+   "pasta": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687",
+   "assunto": "up"
+  },
+  "609fa1e": {
+   "data": "2025-01-23",
+   "data_completa": "2025-01-23 13:36:32 -0300",
+   "rodada": "04-llama3.2-1b_2025-01-23",
+   "pasta": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e",
+   "assunto": "up"
+  },
+  "7c1b265": {
+   "data": "2025-01-23",
+   "data_completa": "2025-01-23 13:53:10 -0300",
+   "rodada": "04-llama3.2-1b_2025-01-23",
+   "pasta": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265",
+   "assunto": "Up"
+  },
+  "f52bf7f": {
+   "data": "2025-01-23",
+   "data_completa": "2025-01-23 17:21:08 -0300",
+   "rodada": "05-mixtral-8x7b_2025-01-23",
+   "pasta": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f",
+   "assunto": "up"
+  },
+  "90aa55b": {
+   "data": "2025-01-23",
+   "data_completa": "2025-01-23 22:56:48 -0300",
+   "rodada": "05-mixtral-8x7b_2025-01-23",
+   "pasta": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b",
+   "assunto": "up"
+  },
+  "437046d": {
+   "data": "2025-01-23",
+   "data_completa": "2025-01-23 22:57:36 -0300",
+   "rodada": "05-mixtral-8x7b_2025-01-23",
+   "pasta": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d",
+   "assunto": "UP"
+  },
+  "021ff39": {
+   "data": "2025-01-28",
+   "data_completa": "2025-01-28 11:24:03 -0300",
+   "rodada": "06-deepseek-r1-8b_2025-01-28_a_2025-02-02",
+   "pasta": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39",
+   "assunto": "up"
+  },
+  "5ead925": {
+   "data": "2025-02-02",
+   "data_completa": "2025-02-02 16:57:05 -0300",
+   "rodada": "06-deepseek-r1-8b_2025-01-28_a_2025-02-02",
+   "pasta": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925",
+   "assunto": "up"
+  },
+  "dff3232": {
+   "data": "2025-02-02",
+   "data_completa": "2025-02-02 16:58:18 -0300",
+   "rodada": "06-deepseek-r1-8b_2025-01-28_a_2025-02-02",
+   "pasta": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232",
+   "assunto": "up"
+  },
+  "0d47045": {
+   "data": "2025-02-02",
+   "data_completa": "2025-02-02 22:45:16 -0300",
+   "rodada": "07-deepseek-r1-1.5b_2025-02-02",
+   "pasta": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045",
+   "assunto": "up"
+  },
+  "7f22ef7": {
+   "data": "2025-02-02",
+   "data_completa": "2025-02-02 22:46:11 -0300",
+   "rodada": "07-deepseek-r1-1.5b_2025-02-02",
+   "pasta": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7",
+   "assunto": "up"
+  }
+ },
+ "arquivos": [
+  {
+   "destino": "dados/testset_openai_4omini.jsonl",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "testset_openai_4omini.jsonl",
+   "sha256_origem": "05543aadbca21184b6da18ae3339dedee48d88d0bbbad001c884b76e13858946",
+   "sha256_destino": "05543aadbca21184b6da18ae3339dedee48d88d0bbbad001c884b76e13858946"
+  },
+  {
+   "destino": "dados/result_gpt4omini_gpt4omini.csv",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "result_gpt4omini_gpt4omini.csv",
+   "sha256_origem": "f04e817f96afd09a5e3db7ff2b20af8a2fca3265ce277372a149959cb9b39ac5",
+   "sha256_destino": "f04e817f96afd09a5e3db7ff2b20af8a2fca3265ce277372a149959cb9b39ac5"
+  },
+  {
+   "destino": "dados/result_gpt4omini_llama3.2_3b.csv",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "result_gpt4omini_llama3.2_3b.csv",
+   "sha256_origem": "e806decbd806d2fa9ffd084dd0847eeb98a444637689da3e2b1b7bb8a049cb6a",
+   "sha256_destino": "e806decbd806d2fa9ffd084dd0847eeb98a444637689da3e2b1b7bb8a049cb6a"
+  },
+  {
+   "destino": "dados/result_gpt4omini_mixtral-8x7b-instruct.csv",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "result_gpt4omini_mixtral-8x7b-instruct.csv",
+   "sha256_origem": "569842add11d1a0edfc30b7430a5de6af628f1604bf279206ddc1b0869960f9c",
+   "sha256_destino": "569842add11d1a0edfc30b7430a5de6af628f1604bf279206ddc1b0869960f9c"
+  },
+  {
+   "destino": "dados/result_gpt4omini_deepseek-r1-8b.csv",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-8b.csv",
+   "sha256_origem": "8456bbdee1b0f102c76992ee36291f7c43f1049961f1dc14176a899dc76d6b22",
+   "sha256_destino": "8456bbdee1b0f102c76992ee36291f7c43f1049961f1dc14176a899dc76d6b22"
+  },
+  {
+   "destino": "dados/result_gpt4omini_llama3.2_1b.csv",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b.csv",
+   "sha256_origem": "66faefde178a3339fa11e08bc73398bb4cb4d87cddbebd9a1e102e7195719a38",
+   "sha256_destino": "66faefde178a3339fa11e08bc73398bb4cb4d87cddbebd9a1e102e7195719a38"
+  },
+  {
+   "destino": "dados/result_gpt4omini_deepseek-r1-1.5b.csv",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-1.5b.csv",
+   "sha256_origem": "5fd94c7dc37c09e90a80d8394ec428979973dc33f9a84522e129933da5326c51",
+   "sha256_destino": "5fd94c7dc37c09e90a80d8394ec428979973dc33f9a84522e129933da5326c51"
+  },
+  {
+   "destino": "dados/persist/default__vector_store.json",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "persist/default__vector_store.json",
+   "sha256_origem": "a45215a3213041dbda76f8b5688eec39c94766b528f315612b976f2e29c6e650",
+   "sha256_destino": "a45215a3213041dbda76f8b5688eec39c94766b528f315612b976f2e29c6e650"
+  },
+  {
+   "destino": "dados/persist/docstore.json",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "persist/docstore.json",
+   "sha256_origem": "20cc8cc33a5f2dac27ef32add5da8b68b4d2a642314f07f76a331a8d4920c1ca",
+   "sha256_destino": "20cc8cc33a5f2dac27ef32add5da8b68b4d2a642314f07f76a331a8d4920c1ca"
+  },
+  {
+   "destino": "dados/persist/graph_store.json",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "persist/graph_store.json",
+   "sha256_origem": "8e0a77744010862225c69da83c585f4f8a42fd551b044ce530dbb1eb6e16742c",
+   "sha256_destino": "8e0a77744010862225c69da83c585f4f8a42fd551b044ce530dbb1eb6e16742c"
+  },
+  {
+   "destino": "dados/persist/image__vector_store.json",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "persist/image__vector_store.json",
+   "sha256_origem": "d17ed74c1649a438e518a8dc56a7772913dfe1ea7a7605bce069c63872431455",
+   "sha256_destino": "d17ed74c1649a438e518a8dc56a7772913dfe1ea7a7605bce069c63872431455"
+  },
+  {
+   "destino": "dados/persist/index_store.json",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "persist/index_store.json",
+   "sha256_origem": "c235ab3e66c4069f2ba83094de46daab4ae26f0df9262a5e260490f8ae3acb85",
+   "sha256_destino": "c235ab3e66c4069f2ba83094de46daab4ae26f0df9262a5e260490f8ae3acb85"
+  },
+  {
+   "destino": "pipeline/util.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "pipeline/combine.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "3d15c8f71e268dbfd970931c3d0f3ae2e71256c77eaca2ab694ecb96a100c491",
+   "sha256_destino": "3d15c8f71e268dbfd970931c3d0f3ae2e71256c77eaca2ab694ecb96a100c491"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "pipeline/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/integrations/llama_index.py",
+   "sha256_origem": "9b8f98dcbab9ade984a9406ccf3c6ec3a67f9d1be72aba873f1a687ba105b95b",
+   "sha256_destino": "9b8f98dcbab9ade984a9406ccf3c6ec3a67f9d1be72aba873f1a687ba105b95b"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/llms/json_load.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/llms/json_load.py",
+   "sha256_origem": "00bf76ecf119905a4405ddf6181add9ccf4f59c944bdec0113b6c4efe52fd71d",
+   "sha256_destino": "00bf76ecf119905a4405ddf6181add9ccf4f59c944bdec0113b6c4efe52fd71d"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/llms/output_parser.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/llms/output_parser.py",
+   "sha256_origem": "ee7f820d0672d9150e60bcabe8c9d0f994b0d5837740662f2e27f77023f41297",
+   "sha256_destino": "ee7f820d0672d9150e60bcabe8c9d0f994b0d5837740662f2e27f77023f41297"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/llms/prompt.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/llms/prompt.py",
+   "sha256_origem": "4826d1c3325e3f1465c927ccb58c45b180b58e802b71d07913bfcb5f0a0dd5aa",
+   "sha256_destino": "4826d1c3325e3f1465c927ccb58c45b180b58e802b71d07913bfcb5f0a0dd5aa"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/testset/filters.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/testset/filters.py",
+   "sha256_origem": "5225a382af145dba20d275dd19c6484a2bceca394095d12edc0db4eb687e1e54",
+   "sha256_destino": "5225a382af145dba20d275dd19c6484a2bceca394095d12edc0db4eb687e1e54"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/testset/generator.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/testset/generator.py",
+   "sha256_origem": "b2d3864ca7886c2581736854f7da5a9814ddc419aa6f638b55b2e9fbc9111aa1",
+   "sha256_destino": "b2d3864ca7886c2581736854f7da5a9814ddc419aa6f638b55b2e9fbc9111aa1"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom/testset/prompts.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom/testset/prompts.py",
+   "sha256_origem": "99015fef32be1f4ae051adc374b3692565081ffe4708f75a550093595f2aa898",
+   "sha256_destino": "99015fef32be1f4ae051adc374b3692565081ffe4708f75a550093595f2aa898"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom_3/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_3/metrics/base.py",
+   "sha256_origem": "857638bf582ce121d169821ec29fb4e28afa34e8f516311247dffd42937ddde8",
+   "sha256_destino": "857638bf582ce121d169821ec29fb4e28afa34e8f516311247dffd42937ddde8"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom_3/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_3/prompt/pydantic_prompt.py",
+   "sha256_origem": "68be36a0bb71e9150b89417c54c65fccd733cb281d9e638abcef18d10fd66688",
+   "sha256_destino": "68be36a0bb71e9150b89417c54c65fccd733cb281d9e638abcef18d10fd66688"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom_3/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_3/testset/transforms/splitters/headline.py",
+   "sha256_origem": "ae3249345ce9b146e87a0b6045ef72b762dca8b9ce4f0fd3f6ec2eddc2ffba07",
+   "sha256_destino": "ae3249345ce9b146e87a0b6045ef72b762dca8b9ce4f0fd3f6ec2eddc2ffba07"
+  },
+  {
+   "destino": "pipeline/historico/ragas_custom_3/utils.py",
+   "origem": "rag_eval",
+   "commit": "4b6ebf4",
+   "caminho_origem": "ragas_custom_3/utils.py",
+   "sha256_origem": "146a6684ac8a341e35aeccd42d8da1dcb8cb56cd998ff9d434c884c10ec7b613",
+   "sha256_destino": "146a6684ac8a341e35aeccd42d8da1dcb8cb56cd998ff9d434c884c10ec7b613"
+  },
+  {
+   "destino": "pipeline/requirements/geracao-testset.txt",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "ff6f5e128a342fcfb433e5135b4b98f9d4ccd452861a8ad86791af1b318aa230",
+   "sha256_destino": "ff6f5e128a342fcfb433e5135b4b98f9d4ccd452861a8ad86791af1b318aa230"
+  },
+  {
+   "destino": "pipeline/requirements/rodada-gpt4omini.txt",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f",
+   "sha256_destino": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f"
+  },
+  {
+   "destino": "pipeline/requirements/rodadas-llama-api-2025.txt",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "pipeline/requirements/rodadas-ollama-2025.txt",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e",
+   "sha256_destino": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-02-02_2256_742372c.ipynb",
+   "origem": "rag_eval",
+   "commit": "742372c",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "0861c567a87da15fbe91623a58acfa3cc6caba78ff73aca6d54fc763318b3b4c",
+   "sha256_destino": "0861c567a87da15fbe91623a58acfa3cc6caba78ff73aca6d54fc763318b3b4c"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-02-02_2245_0d47045.ipynb",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b",
+   "sha256_destino": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-02-02_1657_5ead925.ipynb",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e",
+   "sha256_destino": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-01-28_1124_021ff39.ipynb",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "2f8a4329de6b0ffe954376505054f080232482c1d22a38d87f229e9b0beb54be",
+   "sha256_destino": "2f8a4329de6b0ffe954376505054f080232482c1d22a38d87f229e9b0beb54be"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-01-23_2256_90aa55b.ipynb",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca",
+   "sha256_destino": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1721_f52bf7f.ipynb",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "91c4b78b0bd0e66fe8fa9af9a52ed1c3b5479d2606c338f6379a96bb75d5a41d",
+   "sha256_destino": "91c4b78b0bd0e66fe8fa9af9a52ed1c3b5479d2606c338f6379a96bb75d5a41d"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-01-23_1336_609fa1e.ipynb",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872",
+   "sha256_destino": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-01-17_1135_4253687.ipynb",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "b1a5958916e264f110e3b4cf736557e7f758ee2b69c3e0667f15906c79101dfb",
+   "sha256_destino": "b1a5958916e264f110e3b4cf736557e7f758ee2b69c3e0667f15906c79101dfb"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2025-01-10_1721_5689c6d.ipynb",
+   "origem": "rag_eval",
+   "commit": "5689c6d",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "eb9044acc3ae94184c6938f3afba151d44da7e2dc2aa7a0659caeba02d86387f",
+   "sha256_destino": "eb9044acc3ae94184c6938f3afba151d44da7e2dc2aa7a0659caeba02d86387f"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-11-03_1617_901b490.ipynb",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "55bd826503a1fafdc4f44335c8428605187b3799915d62985a143d826b93fc79",
+   "sha256_destino": "55bd826503a1fafdc4f44335c8428605187b3799915d62985a143d826b93fc79"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-11-03_1550_a91ed19.ipynb",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1d20d0243bdb3aad72fdaea4ce6dad24e82e5db51ea2fca0cf1fd7468cf85212",
+   "sha256_destino": "1d20d0243bdb3aad72fdaea4ce6dad24e82e5db51ea2fca0cf1fd7468cf85212"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-11-01_1153_0015237.ipynb",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1aa656f097179efe54f893c473af6c479ce923208ebde12dfad23788b3440554",
+   "sha256_destino": "1aa656f097179efe54f893c473af6c479ce923208ebde12dfad23788b3440554"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-31_1526_20dc40b.ipynb",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "4097e897aaad243f04a4a05b6b6d005f190031c138a7e6d07d1dbccd7c021f53",
+   "sha256_destino": "4097e897aaad243f04a4a05b6b6d005f190031c138a7e6d07d1dbccd7c021f53"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-29_2121_50b0cf2.ipynb",
+   "origem": "rag_eval",
+   "commit": "50b0cf2",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "a751056cb172bb6ccec2c4950f5e4d4a30ded6ef0239f4ad5834714dfce6e9c8",
+   "sha256_destino": "a751056cb172bb6ccec2c4950f5e4d4a30ded6ef0239f4ad5834714dfce6e9c8"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-29_1838_5cc9c97.ipynb",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "417e8ecff55a78ca163cf57cf1156acfca37e8e11b6a79b71f69e78f2f45b4ce",
+   "sha256_destino": "417e8ecff55a78ca163cf57cf1156acfca37e8e11b6a79b71f69e78f2f45b4ce"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-23_2033_50d572b.ipynb",
+   "origem": "rag_eval",
+   "commit": "50d572b",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "e685719a8aaad21b7569da76c4d8c8fe6dde7b8da65a31ef7004e15eb1ab71d2",
+   "sha256_destino": "e685719a8aaad21b7569da76c4d8c8fe6dde7b8da65a31ef7004e15eb1ab71d2"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-12_2215_5bc35e9.ipynb",
+   "origem": "rag_eval",
+   "commit": "5bc35e9",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "bda6400e626781915b831f116ed48bf9958908eeaba015421ae62f819a6e7038",
+   "sha256_destino": "bda6400e626781915b831f116ed48bf9958908eeaba015421ae62f819a6e7038"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-11_2314_8bb45a5.ipynb",
+   "origem": "rag_eval",
+   "commit": "8bb45a5",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "74243be6ba53d728a8712630123a21006cb461804bdbd1a247295f08164dd380",
+   "sha256_destino": "74243be6ba53d728a8712630123a21006cb461804bdbd1a247295f08164dd380"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-10_1923_e743212.ipynb",
+   "origem": "rag_eval",
+   "commit": "e743212",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "6a0531a9962c3a041711d5076e93f75af9f2584739f82b89dcbaf550ddb56cea",
+   "sha256_destino": "6a0531a9962c3a041711d5076e93f75af9f2584739f82b89dcbaf550ddb56cea"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-09_0826_5c641df.ipynb",
+   "origem": "rag_eval",
+   "commit": "5c641df",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "746bf322d8abda970f689400d8f35f13e4fca2b95866d50e01c144fa1993b018",
+   "sha256_destino": "746bf322d8abda970f689400d8f35f13e4fca2b95866d50e01c144fa1993b018"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-03_1806_064937f.ipynb",
+   "origem": "rag_eval",
+   "commit": "064937f",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "d9bd4cb2d07f8118e9787b2952ac1c861caa3204da310b78a23765fb6cbbf2cf",
+   "sha256_destino": "d9bd4cb2d07f8118e9787b2952ac1c861caa3204da310b78a23765fb6cbbf2cf"
+  },
+  {
+   "destino": "proveniencia/evaluate_todas_as_versoes/2024-10-02_1808_5c432ee.ipynb",
+   "origem": "rag_eval",
+   "commit": "5c432ee",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "d6d245749f11560ac35bd1cc059771bd225e3ed89c381760acad268db5dd0b1b",
+   "sha256_destino": "d6d245749f11560ac35bd1cc059771bd225e3ed89c381760acad268db5dd0b1b"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "417e8ecff55a78ca163cf57cf1156acfca37e8e11b6a79b71f69e78f2f45b4ce",
+   "sha256_destino": "417e8ecff55a78ca163cf57cf1156acfca37e8e11b6a79b71f69e78f2f45b4ce"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "ff6f5e128a342fcfb433e5135b4b98f9d4ccd452861a8ad86791af1b318aa230",
+   "sha256_destino": "ff6f5e128a342fcfb433e5135b4b98f9d4ccd452861a8ad86791af1b318aa230"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/util.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/testa.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "testa.py",
+   "sha256_origem": "298a02d3acf8394d742d71a778d3660e25d2c27ac877ca4acaf3da65133be4dd",
+   "sha256_destino": "298a02d3acf8394d742d71a778d3660e25d2c27ac877ca4acaf3da65133be4dd"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/dataset.ipynb",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "dataset.ipynb",
+   "sha256_origem": "bce5cfb5f35a120f523b221b709c05e346b2303f1dac4704ab98709928245b13",
+   "sha256_destino": "bce5cfb5f35a120f523b221b709c05e346b2303f1dac4704ab98709928245b13"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "c70c34c740211d823cb15ac623618eceee391c480bf01e7e304c7df2fd125fbb",
+   "sha256_destino": "c70c34c740211d823cb15ac623618eceee391c480bf01e7e304c7df2fd125fbb"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "82c08683aa1543287399a527ccd6b076ca8497164c55264b40af98e206721940",
+   "sha256_destino": "82c08683aa1543287399a527ccd6b076ca8497164c55264b40af98e206721940"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "795e4f0964d63f5c7d16dba58b4382032c1dad6db215c5d8140b09a18e53230c",
+   "sha256_destino": "795e4f0964d63f5c7d16dba58b4382032c1dad6db215c5d8140b09a18e53230c"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "18cf329d974f21955edc9d5b9ebddf0136c3a453fff4481ab88b84768ee0a789",
+   "sha256_destino": "18cf329d974f21955edc9d5b9ebddf0136c3a453fff4481ab88b84768ee0a789"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/01-geracao-testset_2024-10-29/2024-10-29_5cc9c97/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "5cc9c97",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "4097e897aaad243f04a4a05b6b6d005f190031c138a7e6d07d1dbccd7c021f53",
+   "sha256_destino": "4097e897aaad243f04a4a05b6b6d005f190031c138a7e6d07d1dbccd7c021f53"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f",
+   "sha256_destino": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/util.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/testa.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "testa.py",
+   "sha256_origem": "fe652a7c9fbbab5148c90822fa5be8c8bccc56204b46c0cd6117bfb71dcae436",
+   "sha256_destino": "fe652a7c9fbbab5148c90822fa5be8c8bccc56204b46c0cd6117bfb71dcae436"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac",
+   "sha256_destino": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1",
+   "sha256_destino": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-10-31_20dc40b/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1aa656f097179efe54f893c473af6c479ce923208ebde12dfad23788b3440554",
+   "sha256_destino": "1aa656f097179efe54f893c473af6c479ce923208ebde12dfad23788b3440554"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f",
+   "sha256_destino": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/util.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/testa.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "testa.py",
+   "sha256_origem": "fe652a7c9fbbab5148c90822fa5be8c8bccc56204b46c0cd6117bfb71dcae436",
+   "sha256_destino": "fe652a7c9fbbab5148c90822fa5be8c8bccc56204b46c0cd6117bfb71dcae436"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac",
+   "sha256_destino": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1",
+   "sha256_destino": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-01_0015237/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1d20d0243bdb3aad72fdaea4ce6dad24e82e5db51ea2fca0cf1fd7468cf85212",
+   "sha256_destino": "1d20d0243bdb3aad72fdaea4ce6dad24e82e5db51ea2fca0cf1fd7468cf85212"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f",
+   "sha256_destino": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/util.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/testa.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "testa.py",
+   "sha256_origem": "fe652a7c9fbbab5148c90822fa5be8c8bccc56204b46c0cd6117bfb71dcae436",
+   "sha256_destino": "fe652a7c9fbbab5148c90822fa5be8c8bccc56204b46c0cd6117bfb71dcae436"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac",
+   "sha256_destino": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1",
+   "sha256_destino": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_a91ed19/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "55bd826503a1fafdc4f44335c8428605187b3799915d62985a143d826b93fc79",
+   "sha256_destino": "55bd826503a1fafdc4f44335c8428605187b3799915d62985a143d826b93fc79"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f",
+   "sha256_destino": "b49b4b6e08c15e65bbfba2418e8f7625ce4434b0690be365e38fa1771bdbce4f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/util.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/testa.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "testa.py",
+   "sha256_origem": "9a6bbb0a582d8379958a27d734727195f13d1803dd2e3e035197267ff8941a22",
+   "sha256_destino": "9a6bbb0a582d8379958a27d734727195f13d1803dd2e3e035197267ff8941a22"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac",
+   "sha256_destino": "f9291a41855ca9de83637c95a477fdf3ecb4c003dfcc22c96ee2261426d47aac"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1",
+   "sha256_destino": "48e20b808a4fe444adde65b2445234707d9794a40b5d922dc859e19222bb27c1"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/2024-11-03_901b490/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "901b490",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "b1a5958916e264f110e3b4cf736557e7f758ee2b69c3e0667f15906c79101dfb",
+   "sha256_destino": "b1a5958916e264f110e3b4cf736557e7f758ee2b69c3e0667f15906c79101dfb"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/util.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/combine.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "5a42a553d927bfe94b353927b934e1bdced8eea301fee071934106ae4322f5ff",
+   "sha256_destino": "5a42a553d927bfe94b353927b934e1bdced8eea301fee071934106ae4322f5ff"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/03-llama3.2-3b_2025-01-17/2025-01-17_4253687/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "4253687",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872",
+   "sha256_destino": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/util.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/combine.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "5a42a553d927bfe94b353927b934e1bdced8eea301fee071934106ae4322f5ff",
+   "sha256_destino": "5a42a553d927bfe94b353927b934e1bdced8eea301fee071934106ae4322f5ff"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_609fa1e/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872",
+   "sha256_destino": "1fddb87701b80d8545a862ad71d52a03d36275c7d0028034ac9493fef67fd872"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/util.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/combine.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "a224513732ec50f2537f003b7f96c79e76546e190a2ca1b554817fa916ea65b4",
+   "sha256_destino": "a224513732ec50f2537f003b7f96c79e76546e190a2ca1b554817fa916ea65b4"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/2025-01-23_7c1b265/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "7c1b265",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "91c4b78b0bd0e66fe8fa9af9a52ed1c3b5479d2606c338f6379a96bb75d5a41d",
+   "sha256_destino": "91c4b78b0bd0e66fe8fa9af9a52ed1c3b5479d2606c338f6379a96bb75d5a41d"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/util.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/combine.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "a224513732ec50f2537f003b7f96c79e76546e190a2ca1b554817fa916ea65b4",
+   "sha256_destino": "a224513732ec50f2537f003b7f96c79e76546e190a2ca1b554817fa916ea65b4"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_f52bf7f/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca",
+   "sha256_destino": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/util.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/combine.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "a224513732ec50f2537f003b7f96c79e76546e190a2ca1b554817fa916ea65b4",
+   "sha256_destino": "a224513732ec50f2537f003b7f96c79e76546e190a2ca1b554817fa916ea65b4"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_90aa55b/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca",
+   "sha256_destino": "f3a768b1608e90ae54793dc243e3d4fad73e5fc5638d8e31796c30d5378723ca"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544",
+   "sha256_destino": "550ea85e6c65b83908efa255982ef761cdd403d72ac7ff8ce1b4003e1236f544"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/util.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/combine.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "35eb9834df6ec357dda628a34396d681038b15acfd7e961e32cf72050115635a",
+   "sha256_destino": "35eb9834df6ec357dda628a34396d681038b15acfd7e961e32cf72050115635a"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/2025-01-23_437046d/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "437046d",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "2f8a4329de6b0ffe954376505054f080232482c1d22a38d87f229e9b0beb54be",
+   "sha256_destino": "2f8a4329de6b0ffe954376505054f080232482c1d22a38d87f229e9b0beb54be"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e",
+   "sha256_destino": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/util.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/combine.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "35eb9834df6ec357dda628a34396d681038b15acfd7e961e32cf72050115635a",
+   "sha256_destino": "35eb9834df6ec357dda628a34396d681038b15acfd7e961e32cf72050115635a"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-01-28_021ff39/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e",
+   "sha256_destino": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e",
+   "sha256_destino": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/util.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/combine.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "35eb9834df6ec357dda628a34396d681038b15acfd7e961e32cf72050115635a",
+   "sha256_destino": "35eb9834df6ec357dda628a34396d681038b15acfd7e961e32cf72050115635a"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_5ead925/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e",
+   "sha256_destino": "b3841fb4c17b0d48af274cf2dace65e1516263dde2569f942e84dfc67337682e"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e",
+   "sha256_destino": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/util.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/combine.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "b5a61b5c42b03dd7ca061bcf040c066e2cade102dab62d65c4852af26f58bb7f",
+   "sha256_destino": "b5a61b5c42b03dd7ca061bcf040c066e2cade102dab62d65c4852af26f58bb7f"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/2025-02-02_dff3232/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "dff3232",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b",
+   "sha256_destino": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e",
+   "sha256_destino": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/util.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/combine.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "b5a61b5c42b03dd7ca061bcf040c066e2cade102dab62d65c4852af26f58bb7f",
+   "sha256_destino": "b5a61b5c42b03dd7ca061bcf040c066e2cade102dab62d65c4852af26f58bb7f"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_0d47045/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/evaluate.ipynb",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "evaluate.ipynb",
+   "sha256_origem": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b",
+   "sha256_destino": "c053b6adc8e753fa814b266f2bbf251f2dbe74c20a104744c4ff5ca916dfb02b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/requirements.txt",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "requirements.txt",
+   "sha256_origem": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e",
+   "sha256_destino": "fa2b9a34864007819fbb2fd6d25449656ea846d118cde26a024481f21dc0520e"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/util.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "util.py",
+   "sha256_origem": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708",
+   "sha256_destino": "42acd750870d42ab0ea7d1487d269456d283ef4fc404809379773f39c6fb3708"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/combine.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "combine.py",
+   "sha256_origem": "3d15c8f71e268dbfd970931c3d0f3ae2e71256c77eaca2ab694ecb96a100c491",
+   "sha256_destino": "3d15c8f71e268dbfd970931c3d0f3ae2e71256c77eaca2ab694ecb96a100c491"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/dataset_schema.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/dataset_schema.py",
+   "sha256_origem": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c",
+   "sha256_destino": "1080957a71d5fcd0c868864530b3ffb0ef159d51a242255152b6f2950f49a03c"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/integrations/llama_index.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/integrations/llama_index.py",
+   "sha256_origem": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630",
+   "sha256_destino": "f0a98055260bc579f192110b98687d347af1d149fd845966429c30dfc7bf0630"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/llms/base.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/llms/base.py",
+   "sha256_origem": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40",
+   "sha256_destino": "6f85bf424b92d757a2fcb174a68261dab000c34426ae04e66ad427dc10a4bd40"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/metrics/base.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/metrics/base.py",
+   "sha256_origem": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7",
+   "sha256_destino": "12ba3e9d96775751907596ea18413adb95cd165a465b85ba6f27ea5b94e983a7"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/prompt/mixin.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/prompt/mixin.py",
+   "sha256_origem": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f",
+   "sha256_destino": "9b98674d2150f11351b3af17e5af86e4d2ab1036532291305823c18a1822567f"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/prompt/pydantic_prompt.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/prompt/pydantic_prompt.py",
+   "sha256_origem": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51",
+   "sha256_destino": "8a57ffff9fdf0d23bc3c001ffa5c1ef716303ea0ecd230953da73d05a2e9ea51"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/testset/synthesizers/generate.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/testset/synthesizers/generate.py",
+   "sha256_origem": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b",
+   "sha256_destino": "7aaad276afb9652d727f0dd9469d37d1f8355e8e84917018259c381691a6c37b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/testset/transforms/splitters/headline.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/testset/transforms/splitters/headline.py",
+   "sha256_origem": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60",
+   "sha256_destino": "d5ffaf456a41541ed433112a89773c4ca31d9d9ab80d328e347ab146fbfccb60"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/2025-02-02_7f22ef7/ragas_custom_2/utils.py",
+   "origem": "rag_eval",
+   "commit": "7f22ef7",
+   "caminho_origem": "ragas_custom_2/utils.py",
+   "sha256_origem": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b",
+   "sha256_destino": "dce6c651bc678dabadcdb8cbca5638e54d207037ea00c266d8a378926b45ac4b"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_1.csv",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-1.5b_1.csv",
+   "sha256_origem": "2ee8f0d6aed2df7405698dda3ccb2d62a2fa0238c1bf79ce2034b1849ea9ff5d",
+   "sha256_destino": "2ee8f0d6aed2df7405698dda3ccb2d62a2fa0238c1bf79ce2034b1849ea9ff5d",
+   "commit_adicao": "0d47045"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_2.csv",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-1.5b_2.csv",
+   "sha256_origem": "114fe1cd27863158c6e072a4455235bad5476292788238fd55f0789bfe742f26",
+   "sha256_destino": "114fe1cd27863158c6e072a4455235bad5476292788238fd55f0789bfe742f26",
+   "commit_adicao": "0d47045"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_3.csv",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-1.5b_3.csv",
+   "sha256_origem": "6ec6a8a2e21802de8bee5352d47ad062c95845cca7666a214e764ffbbebcbf4b",
+   "sha256_destino": "6ec6a8a2e21802de8bee5352d47ad062c95845cca7666a214e764ffbbebcbf4b",
+   "commit_adicao": "0d47045"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_4.csv",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-1.5b_4.csv",
+   "sha256_origem": "f8a5cf2cafc95c35a0dafde2aead970cb5714262251f91b672f841c84d143192",
+   "sha256_destino": "f8a5cf2cafc95c35a0dafde2aead970cb5714262251f91b672f841c84d143192",
+   "commit_adicao": "0d47045"
+  },
+  {
+   "destino": "proveniencia/07-deepseek-r1-1.5b_2025-02-02/parciais/result_gpt4omini_deepseek-r1-1.5b_5.csv",
+   "origem": "rag_eval",
+   "commit": "0d47045",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-1.5b_5.csv",
+   "sha256_origem": "da558282b2213fc6a71b44fd68944123c6d7c90d2388ccb4f18e1f8cfa6e08a2",
+   "sha256_destino": "da558282b2213fc6a71b44fd68944123c6d7c90d2388ccb4f18e1f8cfa6e08a2",
+   "commit_adicao": "0d47045"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_1.csv",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-8b_1.csv",
+   "sha256_origem": "3f85cd61bb95bb4c6843c63e62fdb5c40630cb3492455f2440022ef283600c21",
+   "sha256_destino": "3f85cd61bb95bb4c6843c63e62fdb5c40630cb3492455f2440022ef283600c21",
+   "commit_adicao": "021ff39"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_2.csv",
+   "origem": "rag_eval",
+   "commit": "021ff39",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-8b_2.csv",
+   "sha256_origem": "54a5eec830a4f89c593c8434a192b2287b3ffafffbbbb98e0d1848a0153dffb6",
+   "sha256_destino": "54a5eec830a4f89c593c8434a192b2287b3ffafffbbbb98e0d1848a0153dffb6",
+   "commit_adicao": "021ff39"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_3.csv",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-8b_3.csv",
+   "sha256_origem": "d9047aad519d15154f44d22acae6da90ac6511989807fb6446abb43c28cfd479",
+   "sha256_destino": "d9047aad519d15154f44d22acae6da90ac6511989807fb6446abb43c28cfd479",
+   "commit_adicao": "5ead925"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_4.csv",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-8b_4.csv",
+   "sha256_origem": "1ace56bdf986bdd12d8f3b171b97c88919864f0e26a06e47dc9387aa0e186cf6",
+   "sha256_destino": "1ace56bdf986bdd12d8f3b171b97c88919864f0e26a06e47dc9387aa0e186cf6",
+   "commit_adicao": "5ead925"
+  },
+  {
+   "destino": "proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/result_gpt4omini_deepseek-r1-8b_5.csv",
+   "origem": "rag_eval",
+   "commit": "5ead925",
+   "caminho_origem": "result_gpt4omini_deepseek-r1-8b_5.csv",
+   "sha256_origem": "0df5967ed0c05816785370ac19ff7b8372f1826a7f76165ec654d95a7aef8b13",
+   "sha256_destino": "0df5967ed0c05816785370ac19ff7b8372f1826a7f76165ec654d95a7aef8b13",
+   "commit_adicao": "5ead925"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/parciais/result_gpt4omini_gpt4omini_1.csv",
+   "origem": "rag_eval",
+   "commit": "20dc40b",
+   "caminho_origem": "result_gpt4omini_gpt4omini_1.csv",
+   "sha256_origem": "fee66aedf587df44e090f556f9ceba373345c058860aee81b4281091b5117c6d",
+   "sha256_destino": "fee66aedf587df44e090f556f9ceba373345c058860aee81b4281091b5117c6d",
+   "commit_adicao": "20dc40b"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/parciais/result_gpt4omini_gpt4omini_2.csv",
+   "origem": "rag_eval",
+   "commit": "0015237",
+   "caminho_origem": "result_gpt4omini_gpt4omini_2.csv",
+   "sha256_origem": "5b41f329b4616257d1dea973871703066187fff56d18f75a0eae7cfc08bc3f40",
+   "sha256_destino": "5b41f329b4616257d1dea973871703066187fff56d18f75a0eae7cfc08bc3f40",
+   "commit_adicao": "0015237"
+  },
+  {
+   "destino": "proveniencia/02-gpt4omini_2024-10-31_a_2024-11-03/parciais/result_gpt4omini_gpt4omini_3.csv",
+   "origem": "rag_eval",
+   "commit": "a91ed19",
+   "caminho_origem": "result_gpt4omini_gpt4omini_3.csv",
+   "sha256_origem": "623c7c7876b6e40e19c6b0d5f2cab183f5aea913e956c98b66d5a6190b97be44",
+   "sha256_destino": "623c7c7876b6e40e19c6b0d5f2cab183f5aea913e956c98b66d5a6190b97be44",
+   "commit_adicao": "a91ed19"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_1.csv",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b_1.csv",
+   "sha256_origem": "3109365d87a8931ac40f0616a583c7bb4671513ced3c007d009ee6b9615d9978",
+   "sha256_destino": "3109365d87a8931ac40f0616a583c7bb4671513ced3c007d009ee6b9615d9978",
+   "commit_adicao": "609fa1e"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_2.csv",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b_2.csv",
+   "sha256_origem": "c8d8bff93760cf9c8a7ef730ecf6b52be762291429c4806b376375f05299b762",
+   "sha256_destino": "c8d8bff93760cf9c8a7ef730ecf6b52be762291429c4806b376375f05299b762",
+   "commit_adicao": "609fa1e"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_3.csv",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b_3.csv",
+   "sha256_origem": "0032fbf7bbeb22b9bec7dd59510eaeb505188e5c0d06240d05d6cbacd6c91f6f",
+   "sha256_destino": "0032fbf7bbeb22b9bec7dd59510eaeb505188e5c0d06240d05d6cbacd6c91f6f",
+   "commit_adicao": "609fa1e"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_4.csv",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b_4.csv",
+   "sha256_origem": "c80f1cff138816763d3795e1db8325db18db94e04e147d4a7f4e92b19cf33704",
+   "sha256_destino": "c80f1cff138816763d3795e1db8325db18db94e04e147d4a7f4e92b19cf33704",
+   "commit_adicao": "609fa1e"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_5.csv",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b_5.csv",
+   "sha256_origem": "3656973451c101c28382c3eb5e0517ecc7c9f805bc39d151d7900a5180286edf",
+   "sha256_destino": "3656973451c101c28382c3eb5e0517ecc7c9f805bc39d151d7900a5180286edf",
+   "commit_adicao": "609fa1e"
+  },
+  {
+   "destino": "proveniencia/04-llama3.2-1b_2025-01-23/parciais/result_gpt4omini_llama3.2_1b_6.csv",
+   "origem": "rag_eval",
+   "commit": "609fa1e",
+   "caminho_origem": "result_gpt4omini_llama3.2_1b_6.csv",
+   "sha256_origem": "8a463ad0a24f10a20828c4b1cefb1cfeb5ed64a5c100ec22e57a2c9f5dc77deb",
+   "sha256_destino": "8a463ad0a24f10a20828c4b1cefb1cfeb5ed64a5c100ec22e57a2c9f5dc77deb",
+   "commit_adicao": "609fa1e"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_1.csv",
+   "origem": "rag_eval",
+   "commit": "f52bf7f",
+   "caminho_origem": "result_gpt4omini_mixtral-8x7b-instruct_1.csv",
+   "sha256_origem": "1100c10f6a838d8145bd658f21304a6615ddf401573095cce9de7d6c55620fbf",
+   "sha256_destino": "1100c10f6a838d8145bd658f21304a6615ddf401573095cce9de7d6c55620fbf",
+   "commit_adicao": "f52bf7f"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_2.csv",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "result_gpt4omini_mixtral-8x7b-instruct_2.csv",
+   "sha256_origem": "dd5854713b43c1e7ce71abef8944cbf4ca32e907c9ee6290df26a0894a191251",
+   "sha256_destino": "dd5854713b43c1e7ce71abef8944cbf4ca32e907c9ee6290df26a0894a191251",
+   "commit_adicao": "90aa55b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_3.csv",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "result_gpt4omini_mixtral-8x7b-instruct_3.csv",
+   "sha256_origem": "d57df803d2fd72cf23a96201718cfba637e445acad3369c2026d73992acdfcb1",
+   "sha256_destino": "d57df803d2fd72cf23a96201718cfba637e445acad3369c2026d73992acdfcb1",
+   "commit_adicao": "90aa55b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_4.csv",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "result_gpt4omini_mixtral-8x7b-instruct_4.csv",
+   "sha256_origem": "e79f28ab19c98376c563385d9cd9fc929667458a719a43b7644022d2b0fc36f8",
+   "sha256_destino": "e79f28ab19c98376c563385d9cd9fc929667458a719a43b7644022d2b0fc36f8",
+   "commit_adicao": "90aa55b"
+  },
+  {
+   "destino": "proveniencia/05-mixtral-8x7b_2025-01-23/parciais/result_gpt4omini_mixtral-8x7b-instruct_5.csv",
+   "origem": "rag_eval",
+   "commit": "90aa55b",
+   "caminho_origem": "result_gpt4omini_mixtral-8x7b-instruct_5.csv",
+   "sha256_origem": "9b6c3e256ad38885489dd3955de9e218b333446f617b80801f9d6317abce7b44",
+   "sha256_destino": "9b6c3e256ad38885489dd3955de9e218b333446f617b80801f9d6317abce7b44",
+   "commit_adicao": "90aa55b"
+  },
+  {
+   "destino": "scripts/calcular_numeros_tcc.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "scripts/calcular_numeros_tcc.py",
+   "sha256_origem": "c52a1aef3ea0e8c39dc0d5910f2576a12c57795fb002547d7b0f73decbab0e30",
+   "sha256_destino": "04ef48f7b118438897993a5f9b29406fe2a4e89b2bebfb0cf240a4b6f3d40cac",
+   "patch": "proveniencia/patches/calcular_numeros_tcc.diff",
+   "ajustes": [
+    "P1"
+   ]
+  },
+  {
+   "destino": "scripts/relevancia_sem_zeros.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "scripts/relevancia_sem_zeros.py",
+   "sha256_origem": "8214c52a52572616820f9de1b0997c381a069af0989b3a2b6d7e5da306eb19b9",
+   "sha256_destino": "e4ea70b0728c855445a6e46c4600b9170130ec2ac958173264c9bb8f60d90eec",
+   "patch": "proveniencia/patches/relevancia_sem_zeros.diff",
+   "ajustes": [
+    "P1"
+   ]
+  },
+  {
+   "destino": "scripts/gerar_figuras_rag.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "scripts/gerar_figuras_rag.py",
+   "sha256_origem": "6d1c6db119f9cae0237533855970416ed280c3bb57bf8fcd1d26f919f5709271",
+   "sha256_destino": "0e0b3048da3e5d87cac7ed620dd66d43bac5e2adb78fda4a126ff2d32251fcfa",
+   "patch": "proveniencia/patches/gerar_figuras_rag.diff",
+   "ajustes": [
+    "P1",
+    "P2"
+   ]
+  },
+  {
+   "destino": "scripts/recontar_amostras.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "scripts/recontar_amostras.py",
+   "sha256_origem": "cb0af80271fe11798ae1c8f4d49ac991a185ed4e539f71ff2ac1584f921e11e5",
+   "sha256_destino": "14bca03a2a731c750293b2c00fa9b65a2c7dd2e14ff4560e6eb56f4f28e78189",
+   "patch": "proveniencia/patches/recontar_amostras.diff",
+   "ajustes": [
+    "P1",
+    "P3"
+   ]
+  },
+  {
+   "destino": "scripts/gerar_tabelas.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "scripts/gerar_tabelas.py",
+   "sha256_origem": "88f9c492539b919cae74a649f8c0bca13054d1ed25e1dac06ce1c2be67da6b9d",
+   "sha256_destino": "5e8e4ba21b006b1b44e37aec7380793b71b33361ea719824eb447b3d6a190f94",
+   "patch": "proveniencia/patches/gerar_tabelas.diff",
+   "ajustes": [
+    "P4"
+   ]
+  },
+  {
+   "destino": "tests/test_numeros_tcc.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "tests/test_numeros_tcc.py",
+   "sha256_origem": "31de59fd6e12ab8f7f37146a9c4e5c6cf2d6715a3a770a91882e0505d42bf527",
+   "sha256_destino": "18417a52d8f67da552ea704dc637c0b81b43bd4a04ecf19515e15b427b10a401",
+   "patch": "proveniencia/patches/test_numeros_tcc.diff",
+   "ajustes": [
+    "P1",
+    "P4"
+   ]
+  },
+  {
+   "destino": "tests/test_recontar_amostras.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "tests/test_recontar_amostras.py",
+   "sha256_origem": "f8a99aa1d8a6b1bd9552d5d03c1bad3c4b15e99c975b84d99d937de54027b22f",
+   "sha256_destino": "ea69a17b1af0f351d0f6e4bf4e77d422f361c2c20fc298de5eb04735824a03ae",
+   "patch": "proveniencia/patches/test_recontar_amostras.diff",
+   "ajustes": [
+    "P3",
+    "P4"
+   ]
+  },
+  {
+   "destino": "tests/test_gerar_tabelas.py",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "tests/test_gerar_tabelas.py",
+   "sha256_origem": "a8628ea453a546a328058717a6a89a4039711d0770559cc3ff027e547c86ecd1",
+   "sha256_destino": "b4fd21dc4249222af757c461db3c5a2143fe020a2d67be00c7f23e8d00ccc2b0",
+   "patch": "proveniencia/patches/test_gerar_tabelas.diff",
+   "ajustes": [
+    "P4"
+   ]
+  },
+  {
+   "destino": "resultados/figuras/heatmap_comparativo.png",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "TCC/Cap04/heatmap_comparativo.png",
+   "sha256_origem": "466e9fdadf780fe9a827f472a080233b79f82658c34236dc95ff2f6fc29275c9",
+   "sha256_destino": "466e9fdadf780fe9a827f472a080233b79f82658c34236dc95ff2f6fc29275c9"
+  },
+  {
+   "destino": "resultados/figuras/fidelidade_idioma.png",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "TCC/Cap04/fidelidade_idioma.png",
+   "sha256_origem": "fc6d840bff8867a0d3cb2766c9515f23bda3c0135cd458463bd14360619a4a93",
+   "sha256_destino": "fc6d840bff8867a0d3cb2766c9515f23bda3c0135cd458463bd14360619a4a93"
+  },
+  {
+   "destino": "resultados/figuras/diferencas_ic.png",
+   "origem": "anchovy (TCC)",
+   "commit": "89d15f2",
+   "caminho_origem": "TCC/Cap04/diferencas_ic.png",
+   "sha256_origem": "99495b886c7fc5faeff873d767bb579dc86ad7da1822dec986935b34a861c439",
+   "sha256_destino": "99495b886c7fc5faeff873d767bb579dc86ad7da1822dec986935b34a861c439"
+  }
+ ],
+ "novos": [
+  {
+   "destino": "dados/classificacao_testset.csv",
+   "sha256": "2cbbc5400b4d9ba8a15faacc2ce30823049278241157edcb820b8bef022dd341",
+   "descricao": "classificação linha a linha do conjunto de testes (Seção 3.5); origem: levantamento de 08/12/2026"
+  },
+  {
+   "destino": "dados/anotacoes/grafia_ids.txt",
+   "sha256": "ce790b9dcc2c10236674a00a13615efe42e238abe73c4122243ad2ecd61dbd34",
+   "descricao": "lista dos 30 ids com erro de grafia"
+  },
+  {
+   "destino": "dados/anotacoes/fora_do_tema_ids.txt",
+   "sha256": "fcc437d6e95311a622d00766269a12db14290c8283dc639288b8810e964e65cd",
+   "descricao": "lista dos 10 ids fora do domínio ou de rodapé"
+  },
+  {
+   "destino": "corpus/MANIFESTO.csv",
+   "sha256": "29f294930ba6bd30f5f84a4bf1c6cb110ff35354ddc9a31515ef2661e19a7609",
+   "descricao": "16 PDFs: nome, páginas, bytes, SHA-256 dos arquivos usados, URL de origem e conferência remota"
+  },
+  {
+   "destino": "corpus/baixar_corpus.py",
+   "sha256": "0ffceb12697e1e68ffc924e006dc2d9e8c8a6f9bc3e6d34fd2f0bb06ea7968ed",
+   "descricao": "baixa e confere o SHA-256"
+  },
+  {
+   "destino": "README.md",
+   "sha256": "5dad9eeab346b06247b88585fc3d49339d95cbee3bea219b97c639d27a8443e5",
+   "descricao": ""
+  },
+  {
+   "destino": "LICENSE-DADOS.md",
+   "sha256": "f3660638dee8667881783e0692cb40b627cf9ea9c7c9946b638aee25c127da4f",
+   "descricao": ""
+  },
+  {
+   "destino": "NOTICE",
+   "sha256": "5b7535923595c8cbe86572a822fac85e6d5f12590455d97454f964a6f3cc8b74",
+   "descricao": ""
+  },
+  {
+   "destino": "CITATION.cff",
+   "sha256": "ad0ea155c49740cbe298afcc00eea6a37d449155ccc3fc09b84005d6afc74c14",
+   "descricao": ""
+  },
+  {
+   "destino": ".gitattributes",
+   "sha256": "af598ca2caccbb42bd1b7bd0574bff07d570277b3c1738b75da9262934c71cbd",
+   "descricao": ""
+  },
+  {
+   "destino": ".gitignore",
+   "sha256": "3cd1af522f834a03e488a2c776ace7ae00e60e3044638e8b014ed5d6017d8fc7",
+   "descricao": ""
+  },
+  {
+   "destino": "requirements-analise.txt",
+   "sha256": "127ada6cd80ed239778bababa7093f7cec3541167fee490d309a0c36c389e490",
+   "descricao": ""
+  },
+  {
+   "destino": "pytest.ini",
+   "sha256": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead",
+   "descricao": ""
+  },
+  {
+   "destino": "LICENSE",
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "descricao": "texto da Apache-2.0"
+  },
+  {
+   "destino": "licencas/CC-BY-4.0.txt",
+   "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+   "descricao": "texto legal da CC BY 4.0"
+  },
+  {
+   "destino": "scripts/contar_classificacao_testset.py",
+   "sha256": "7e9513bc9f889328e5814a8881aa84a7615031e23b6c27909a898075b36a8aa2",
+   "descricao": ""
+  },
+  {
+   "destino": "scripts/imprimir_tabelas.py",
+   "sha256": "78afab95aca8f76dfff3a00fb0c9e1ef5449db6cdf37e9e3cb8d8e2352d9f99c",
+   "descricao": ""
+  },
+  {
+   "destino": "scripts/trechos_vs_indice.py",
+   "sha256": "00aabe310d935de894e0605f3b3d3353566cd5a1b2f98383a6258800af6cbbf6",
+   "descricao": ""
+  },
+  {
+   "destino": "tests/test_classificacao_testset.py",
+   "sha256": "e850b585028e6fc3868ade091b8d93e467f9693713c0fcb6581586afaea42eb0",
+   "descricao": ""
+  },
+  {
+   "destino": "tests/test_corpus.py",
+   "sha256": "841ef7cdaba9ec6afde775f5eb544992cb8c6866615951144dd5e755ead3c153",
+   "descricao": ""
+  },
+  {
+   "destino": "tests/test_proveniencia.py",
+   "sha256": "634b5cf5ca12ab3fdb54b9e2f9a5b25d819588ee72f0289e5a3d89206443818c",
+   "descricao": ""
+  },
+  {
+   "destino": "tests/test_reproducao.py",
+   "sha256": "08d2b12196e02309bdb2334323995cf31a8f431d6745d19bff1c5bd4c5ea079b",
+   "descricao": ""
+  },
+  {
+   "destino": "resultados/numeros_tcc.json",
+   "sha256": "838edb0a00649e0f600ad12a7ea3648e1a6dfb2ae4759a5225a3b6bd42b764e0",
+   "descricao": "recálculo congelado de todos os números do Capítulo 4, da Conclusão e do Resumo"
+  },
+  {
+   "destino": "resultados/relevancia_sem_zeros.txt",
+   "sha256": "31fc3a02b7e7abe69bedbf945d871061e2caf18535a4cc824ece164d770e3d55",
+   "descricao": "zeros da relevância e IC sem as amostras zeradas"
+  },
+  {
+   "destino": "resultados/recontagem.json",
+   "sha256": "929d1af605ebe5b8b43159a298f4cc12b635e3634508bc60fb3d926b3ffbf391",
+   "descricao": "saída de recontar_amostras.py --json (instantâneos)"
+  },
+  {
+   "destino": "resultados/tabelas/tabela_4_1_ranking.md",
+   "sha256": "6fca6310ad6fcf0f95602f3d33102f465f1fab75aba75eb05ecb0586203eab50",
+   "descricao": "tabela do Capítulo 4 em Markdown"
+  },
+  {
+   "destino": "resultados/tabelas/tabela_4_2_medias.md",
+   "sha256": "7ad40da24e5932cc4445dbb53ea654d05d1f28d521fc71b1e12c136d10f32770",
+   "descricao": "tabela do Capítulo 4 em Markdown"
+  },
+  {
+   "destino": "resultados/tabelas/tabela_4_3_idioma.md",
+   "sha256": "e7a67b595c0537d3e4a2dbb5d4a832585970bfb14cfb4cdada33be70f309b54d",
+   "descricao": "tabela do Capítulo 4 em Markdown"
+  },
+  {
+   "destino": "resultados/contagem_classificacao_testset.txt",
+   "sha256": "6120bde3aafa99f716ef4ed3bebf29a35bbfcdc04c114ee48a3ce049de81d3ad",
+   "descricao": "recontagem da Seção 3.5"
+  },
+  {
+   "destino": "resultados/trechos_vs_indice.txt",
+   "sha256": "5c678ef88da7335b6af5d0fc49c7193f720fdf53aaf87a3a429a355eb1a802de",
+   "descricao": "trechos recuperados x índice de referência"
+  }
+ ]
+}

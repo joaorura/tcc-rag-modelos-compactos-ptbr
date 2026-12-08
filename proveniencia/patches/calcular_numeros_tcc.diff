@@ -1,0 +1,24 @@
+--- a/scripts/calcular_numeros_tcc.py (anchovy (TCC)@89d15f2)
++++ b/scripts/calcular_numeros_tcc.py
+@@ -7,10 +7,10 @@
+ preservado sem alteração (mesmos sorteios); a saída das seções "analise" e "canonico" é idêntica à dos
+ scripts antigos.
+ 
+-  uv run --with numpy --with scipy scripts/calcular_numeros_tcc.py --dados <caminho-local>/rag_eval
++  uv run --with numpy --with scipy scripts/calcular_numeros_tcc.py --dados dados
+ 
+ Dados: 6 CSVs ``result_gpt4omini_*.csv`` e ``testset_openai_4omini.jsonl`` (argumento ``--dados`` ou variável de
+-ambiente ``RAG_EVAL_DIR``; padrão ``<caminho-local>/rag_eval``).
++ambiente ``RAG_EVAL_DIR``; padrão ``<raiz do repositório>/dados``).
+ 
+ Especificação estatística (a do texto, Subseção "analise" do Cap. 4):
+   * pareamento das linhas por (user_input, reference, ordem de ocorrência), na ordem do testset;
+@@ -41,7 +41,7 @@
+ csv.field_size_limit(10 ** 9)
+ SEED = 20261022
+ B = 10_000
+-DADOS_PADRAO = "<caminho-local>/rag_eval"
++DADOS_PADRAO = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "dados")
+ 
+ MODELS = [
+     ("gpt", "GPT-4o-mini", "result_gpt4omini_gpt4omini.csv"),

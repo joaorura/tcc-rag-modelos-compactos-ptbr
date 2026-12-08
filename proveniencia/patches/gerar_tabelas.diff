@@ -1,0 +1,24 @@
+--- a/scripts/gerar_tabelas.py (anchovy (TCC)@89d15f2)
++++ b/scripts/gerar_tabelas.py
+@@ -17,6 +17,7 @@
+ 
+ from __future__ import annotations
+ 
++import os
+ import re
+ import sys
+ from dataclasses import dataclass
+@@ -287,7 +288,12 @@
+     print("\nTABELA 4.1\n" + render_ranking(experiment))
+     print("\nTABELA 4.2\n" + render_metric_means(experiment))
+     if "--comparar" in arguments:
+-        report = compare_with_tex(experiment, Path("TCC/Cap04/Secao41_Resultados.tex"))
++        tcc_dir = Path(os.environ.get("TCC_DIR", Path(__file__).resolve().parents[1] / "tcc"))
++        tex_path = tcc_dir / "Cap04" / "Secao41_Resultados.tex"
++        if not tex_path.is_file():
++            print(f"SEM FONTE LOCAL: fontes do TCC ausentes em {tcc_dir} (defina TCC_DIR)", file=sys.stderr)
++            return 2
++        report = compare_with_tex(experiment, tex_path)
+         print("\nCONFRONTO")
+         print("\n".join(report))
+         divergences = sum("DIVERGE" in line or "não localizada" in line for line in report)

@@ -1,0 +1,40 @@
+--- a/tests/test_recontar_amostras.py (anchovy (TCC)@89d15f2)
++++ b/tests/test_recontar_amostras.py
+@@ -8,6 +8,7 @@
+ from __future__ import annotations
+ 
+ import importlib.util
++import os
+ import re
+ import sys
+ from functools import lru_cache
+@@ -26,7 +27,10 @@
+ 
+ 
+ def _tex(padrao: str) -> str:
+-    arqs = list((RAIZ / "TCC").glob(padrao))
++    tcc = Path(os.environ.get("TCC_DIR", RAIZ / "tcc"))
++    if not tcc.is_dir():
++        pytest.skip(f"fontes do TCC ausentes em {tcc} (defina TCC_DIR)")
++    arqs = list(tcc.glob(padrao))
+     assert len(arqs) == 1, padrao
+     return re.sub(r"\s+", " ", arqs[0].read_text(encoding="utf-8"))
+ 
+@@ -75,7 +79,7 @@
+     assert m and (132 - pal["en"], pal["pt"], pal["es"], pal["mista"]) == (int(m.group(1)), int(m.group(2)), 1, 1)
+ 
+ 
+-@pytest.mark.skipif(not (DADOS / ".git").exists(), reason="rag_eval sem histórico git")
++@pytest.mark.skipif(not R.historico_disponivel(DADOS), reason="sem histórico git nem proveniencia/manifesto.json")
+ def test_tabela_de_execucao_confere_com_historico_git():
+     s37 = _tex("Apendices/ApendiceB.tex")   # a tabela de execução foi para o Apêndice B (corte de 04/12/2026)
+     cfg = R.configuracao(DADOS)
+@@ -111,7 +115,7 @@
+     assert "Llama 3.2 3B & Não registrado & Não registrado & Não registrado" in s37
+ 
+ 
+-@pytest.mark.skipif(not (DADOS / ".git").exists(), reason="rag_eval sem histórico git")
++@pytest.mark.skipif(not R.historico_disponivel(DADOS), reason="sem histórico git nem proveniencia/manifesto.json")
+ def test_latencia_e_vram_nao_tem_registro():
+     """O texto declara VRAM e latência como observadas, sem log: confere que não há log."""
+     t = R.registros_de_tempo(DADOS)

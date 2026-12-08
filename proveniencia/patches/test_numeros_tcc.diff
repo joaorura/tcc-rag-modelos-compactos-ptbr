@@ -1,0 +1,31 @@
+--- a/tests/test_numeros_tcc.py (anchovy (TCC)@89d15f2)
++++ b/tests/test_numeros_tcc.py
+@@ -7,7 +7,7 @@
+ que o texto usa (meio para cima). Um número fora de lugar, ou um texto alterado, quebra a âncora.
+ 
+ Dados: ``--dados`` não existe aqui; use a variável de ambiente ``RAG_EVAL_DIR`` (padrão
+-``<caminho-local>/rag_eval``). Se o diretório não existir, os testes são pulados. Para não recalcular, a
++``<raiz>/dados``). Se o diretório não existir, os testes são pulados. Para não recalcular, a
+ variável ``NUMEROS_TCC_JSON`` pode apontar para o JSON gerado por ``calcular_numeros_tcc.py --saida``.
+ 
+ A concordância com o ``langdetect`` (130/132 no DeepSeek-R1 1.5B) só é conferida quando o pacote está instalado
+@@ -27,8 +27,8 @@
+ import pytest
+ 
+ RAIZ = Path(__file__).resolve().parents[1]
+-TCC = Path(os.environ.get("TCC_DIR", RAIZ / "TCC"))
+-DADOS = Path(os.environ.get("RAG_EVAL_DIR", "<caminho-local>/rag_eval"))
++TCC = Path(os.environ.get("TCC_DIR", RAIZ / "tcc"))
++DADOS = Path(os.environ.get("RAG_EVAL_DIR", RAIZ / "dados"))
+ ARQUIVOS_DADOS = ["testset_openai_4omini.jsonl", "result_gpt4omini_gpt4omini.csv"]
+ 
+ _SPEC = importlib.util.spec_from_file_location("calcular_numeros_tcc", RAIZ / "scripts" / "calcular_numeros_tcc.py")
+@@ -94,6 +94,8 @@
+ 
+ 
+ def ler_tex(rel: str) -> str:
++    if not (TCC / rel).is_file():
++        pytest.skip(f"fontes do TCC ausentes em {TCC} (defina TCC_DIR): âncoras no texto puladas")
+     linhas = (TCC / rel).read_text(encoding="utf-8").splitlines()
+     return normalizar(" ".join(re.sub(r"(?<!\\)%.*", "", l) for l in linhas))
+ 

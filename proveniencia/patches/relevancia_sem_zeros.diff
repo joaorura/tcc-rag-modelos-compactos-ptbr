@@ -1,0 +1,24 @@
+--- a/scripts/relevancia_sem_zeros.py (anchovy (TCC)@89d15f2)
++++ b/scripts/relevancia_sem_zeros.py
+@@ -8,10 +8,10 @@
+ menor de perguntas; reamostrar a pergunta preserva a dependência entre as amostras dela).
+ 
+ Uso:
+-    RAG_EVAL_DIR=<caminho-local>/rag_eval uv run --with pandas --with numpy \
++    RAG_EVAL_DIR=dados \
+         python scripts/relevancia_sem_zeros.py
+ 
+-Dados: ``RAG_EVAL_DIR`` (padrão ``<caminho-local>/rag_eval``), com ``testset_openai_4omini.jsonl`` e
++Dados: ``RAG_EVAL_DIR`` (padrão ``<raiz do repositório>/dados``), com ``testset_openai_4omini.jsonl`` e
+ ``result_gpt4omini_<modelo>.csv``. Semente fixa (``SEMENTE``) e 10.000 reamostragens: a saída é determinística.
+ """
+ from __future__ import annotations
+@@ -24,7 +24,7 @@
+ import numpy as np
+ import pandas as pd
+ 
+-DADOS = Path(os.environ.get("RAG_EVAL_DIR", "<caminho-local>/rag_eval"))
++DADOS = Path(os.environ.get("RAG_EVAL_DIR", Path(__file__).resolve().parents[1] / "dados"))
+ SEMENTE = 1
+ REAMOSTRAGENS = 10000
+ # (chave, nome no texto, sufixo do CSV)

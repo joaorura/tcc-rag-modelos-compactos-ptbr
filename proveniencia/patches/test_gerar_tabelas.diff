@@ -1,0 +1,51 @@
+--- a/tests/test_gerar_tabelas.py (anchovy (TCC)@89d15f2)
++++ b/tests/test_gerar_tabelas.py
+@@ -1,11 +1,15 @@
+ from __future__ import annotations
+ 
+ import importlib.util
++import os
+ import sys
+ from pathlib import Path
+ 
++import pytest
+ 
+-SCRIPT_PATH = Path("scripts/gerar_tabelas.py")
++RAIZ = Path(__file__).resolve().parents[1]
++TCC = Path(os.environ.get("TCC_DIR", RAIZ / "tcc"))
++SCRIPT_PATH = RAIZ / "scripts" / "gerar_tabelas.py"
+ SPEC = importlib.util.spec_from_file_location("gerar_tabelas", SCRIPT_PATH)
+ assert SPEC is not None
+ assert SPEC.loader is not None
+@@ -35,9 +39,6 @@
+     assert model.higher_is_better_mean == 0.5
+     assert model.lower_is_better_mean == 0.5
+     assert model.overall_mean == 0.5
+-    differences = MODULE.compare_with_tex(result, Path("TCC/Cap04/Secao41_Resultados.tex"))
+-    assert differences
+-    assert all("não localizada" not in difference for difference in differences)
+ 
+ 
+ def test_calculate_means_rejects_missing_raw_data(tmp_path: Path) -> None:
+@@ -97,3 +98,21 @@
+     assert "noise_sensitivity: menor melhor" in report
+     assert "harmfulness: menor melhor" in report
+     assert "maliciousness: menor melhor" in report
++
++
++def test_compare_with_tex_locates_every_cell_in_the_tcc_sources(tmp_path: Path) -> None:
++    # Given: as fontes do TCC (TCC_DIR) e os seis CSVs canônicos sintéticos.
++    tex_path = TCC / "Cap04" / "Secao41_Resultados.tex"
++    if not tex_path.is_file():
++        pytest.skip(f"fontes do TCC ausentes em {TCC} (defina TCC_DIR)")
++    source_metrics = tuple(MODULE.SOURCE_METRIC_NAMES[metric] for metric in MODULE.METRIC_ORDER)
++    metrics = ",".join(source_metrics)
++    row = ",".join("0.2" for _ in MODULE.METRIC_ORDER)
++    for filename in MODULE.RAW_RESULT_FILENAMES.values():
++        (tmp_path / filename).write_text(f"{metrics}\n{row}\n", encoding="utf-8")
++    result = MODULE.calculate_means(tmp_path)
++
++    # When / Then: o confronto acha cada valor publicado (os vereditos de divergência não importam aqui).
++    differences = MODULE.compare_with_tex(result, tex_path)
++    assert differences
++    assert all("não localizada" not in difference for difference in differences)

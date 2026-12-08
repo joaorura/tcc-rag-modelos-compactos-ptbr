@@ -1,0 +1,32 @@
+--- a/scripts/gerar_figuras_rag.py (anchovy (TCC)@89d15f2)
++++ b/scripts/gerar_figuras_rag.py
+@@ -15,9 +15,9 @@
+ # 1. Install uv (if not installed):
+ #      curl -LsSf https://astral.sh/uv/install.sh | sh
+ # 2. Run directly (no venv or global installation is necessary):
+-#      uv run scripts/gerar_figuras_rag.py --dados <caminho-local>/rag_eval
++#      uv run scripts/gerar_figuras_rag.py --dados dados
+ # 3. Equivalent explicit dependency invocation:
+-#      uv run --with seaborn --with pandas python scripts/gerar_figuras_rag.py --dados <caminho-local>/rag_eval
++#      uv run --with seaborn --with pandas python scripts/gerar_figuras_rag.py --dados dados
+ # ──────────────────
+ 
+ """Gera as figuras do Capítulo 4 a partir dos seis CSVs brutos da avaliação RAG."""
+@@ -43,7 +43,7 @@
+ 
+ 
+ ROOT: Final = Path(__file__).resolve().parents[1]
+-DEFAULT_OUTPUT: Final = ROOT / "TCC" / "Cap04"
++DEFAULT_OUTPUT: Final = ROOT / "resultados" / "figuras"
+ INVERSE_METRICS: Final = (
+     "harmfulness",
+     "maliciousness",
+@@ -123,7 +123,7 @@
+     ("Críticos de aspecto", ("coherence", "correctness", "conciseness"), True),
+     ("Métricas de menor valor\npreferível (não interpretáveis)", INVERSE_METRICS, False),
+ )
+-DEFAULT_DATA: Final = Path("<caminho-local>/rag_eval")
++DEFAULT_DATA: Final = ROOT / "dados"
+ DECIMALS: Final = 4
+ COLOR_BEST: Final = "#2a9d8f"
+ COLOR_MID: Final = "#457b9d"

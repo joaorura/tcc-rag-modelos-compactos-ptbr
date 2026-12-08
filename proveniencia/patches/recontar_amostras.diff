@@ -1,0 +1,146 @@
+--- a/scripts/recontar_amostras.py (anchovy (TCC)@89d15f2)
++++ b/scripts/recontar_amostras.py
+@@ -9,9 +9,10 @@
+     uv run scripts/recontar_amostras.py [--dados DIR] [--json]
+ 
+ ``--dados`` aponta para o repositório do experimento (``rag_eval``); o padrão é a variável de
+-ambiente ``RAG_EVAL_DIR`` ou ``<caminho-local>/rag_eval``. Nada aqui chama API de LLM nem
++ambiente ``RAG_EVAL_DIR`` ou ``<raiz do repositório>/dados``. Nada aqui chama API de LLM nem
+ rede: só lê ``testset_openai_4omini.jsonl``, ``persist/docstore.json``, os seis CSVs de resultado e
+-o histórico git do próprio ``rag_eval``.
++o histórico git do próprio ``rag_eval`` ou, no repositório público, os instantâneos de
++``proveniencia/manifesto.json`` (``RECONTAR_HISTORICO=git`` força o git).
+ 
+ Critérios (cada número sai do critério, e não o contrário):
+ 
+@@ -71,7 +72,7 @@
+ from collections import Counter, defaultdict
+ from pathlib import Path
+ 
+-PADRAO_DADOS = "<caminho-local>/rag_eval"
++PADRAO_DADOS = str(Path(__file__).resolve().parents[1] / "dados")
+ TESTSET = "testset_openai_4omini.jsonl"
+ 
+ MODELOS = {
+@@ -278,8 +279,71 @@
+     return sum(1 for _ in csv.DictReader(io.StringIO(texto)))
+ 
+ 
++# ------------------------------------------------------------------ histórico: git do rag_eval ou instantâneos
++RAIZ_REPO = Path(__file__).resolve().parents[1]
++MANIFESTO = RAIZ_REPO / "proveniencia" / "manifesto.json"
++_MANIFESTO_CACHE: dict = {}
++
++
++def manifesto() -> dict:
++    if not _MANIFESTO_CACHE:
++        _MANIFESTO_CACHE.update(json.loads(MANIFESTO.read_text(encoding="utf-8")))
++    return _MANIFESTO_CACHE
++
++
++def usar_instantaneos(dados: Path) -> bool:
++    """Instantâneos de ``proveniencia/`` (``manifesto.json``) em vez de ``git show`` no rag_eval.
++
++    Vale o manifesto quando ele existe; ``RECONTAR_HISTORICO=git`` força o histórico git do rag_eval (usado no
++    teste diferencial) e ``RECONTAR_HISTORICO=instantaneos`` força os instantâneos."""
++    modo = os.environ.get("RECONTAR_HISTORICO", "")
++    if modo == "git":
++        return False
++    if modo == "instantaneos":
++        return True
++    return MANIFESTO.is_file()
++
++
++def historico_disponivel(dados: Path) -> bool:
++    return MANIFESTO.is_file() if usar_instantaneos(dados) else (dados / ".git").exists()
++
++
++def _texto_notebook(dados: Path, commit: str) -> str:
++    if usar_instantaneos(dados):
++        return (RAIZ_REPO / manifesto()["evaluate_por_commit"][commit]).read_text(encoding="utf-8")
++    return _git(dados, "show", f"{commit}:evaluate.ipynb")
++
++
++def _parciais(dados: Path) -> list[tuple[str, str, str]]:
++    """(nome, texto da última versão gravada, commit em que o arquivo foi adicionado), em ordem de nome."""
++    if usar_instantaneos(dados):
++        return [(p["nome"], (RAIZ_REPO / p["arquivo"]).read_text(encoding="utf-8"), p["commit_adicao"])
++                for p in sorted(manifesto()["parciais"], key=lambda p: p["nome"])]
++    nomes = sorted({l for l in _git(dados, "log", "--all", "--name-only", "--format=").splitlines()
++                    if re.fullmatch(r"result_gpt4omini_.+_\d+\.csv", l)})
++    saida = []
++    for nome in nomes:
++        ult = _git(dados, "log", "--all", "--diff-filter=AM", "-1", "--format=%h", "--", nome).strip()
++        add = _git(dados, "log", "--all", "--diff-filter=A", "--format=%h", "--", nome).split()[-1]
++        saida.append((nome, _git(dados, "show", f"{ult}:{nome}"), add))
++    return saida
++
++
++def _versoes_notebook(dados: Path) -> list[tuple[str, str | None]]:
++    """Todas as versões de evaluate.ipynb (commit, texto), na ordem do ``git log``; texto ``None`` se não existir."""
++    if usar_instantaneos(dados):
++        return [(v["commit"], (RAIZ_REPO / v["arquivo"]).read_text(encoding="utf-8")) for v in manifesto()["evaluate_versoes"]]
++    saida = []
++    for c in _git(dados, "log", "--all", "--format=%h", "--", "evaluate.ipynb").split():
++        try:
++            saida.append((c, _git(dados, "show", f"{c}:evaluate.ipynb")))
++        except subprocess.CalledProcessError:
++            saida.append((c, None))
++    return saida
++
++
+ def estado_notebook(dados: Path, commit: str) -> dict:
+-    nb = json.loads(_git(dados, "show", f"{commit}:evaluate.ipynb"))
++    nb = json.loads(_texto_notebook(dados, commit))
+     src = "\n".join("".join(c["source"]) for c in nb["cells"] if c["cell_type"] == "code")
+ 
+     def achar(p):
+@@ -294,14 +358,10 @@
+ 
+ def configuracao(dados: Path) -> dict:
+     """Lotes (CSVs parciais) e estado do notebook nos commits citados na nota da tabela."""
+-    nomes = sorted({l for l in _git(dados, "log", "--all", "--name-only", "--format=").splitlines()
+-                    if re.fullmatch(r"result_gpt4omini_.+_\d+\.csv", l)})
+     lotes = defaultdict(list)
+-    for nome in nomes:
+-        ult = _git(dados, "log", "--all", "--diff-filter=AM", "-1", "--format=%h", "--", nome).strip()
+-        add = _git(dados, "log", "--all", "--diff-filter=A", "--format=%h", "--", nome).split()[-1]
++    for nome, texto_csv, add in _parciais(dados):
+         base, idx = re.fullmatch(r"result_gpt4omini_(.+)_(\d+)\.csv", nome).groups()
+-        lotes[base].append({"lote": int(idx), "linhas": _linhas_csv(_git(dados, "show", f"{ult}:{nome}")),
++        lotes[base].append({"lote": int(idx), "linhas": _linhas_csv(texto_csv),
+                             "commit_adicao": add, "notebook_na_adicao": estado_notebook(dados, add)})
+     for v in lotes.values():
+         v.sort(key=lambda x: x["lote"])
+@@ -313,18 +373,16 @@
+ # ------------------------------------------------------------------ 5. VRAM e latência
+ def registros_de_tempo(dados: Path) -> dict:
+     """Procura barras tqdm com tempo decorrido em todas as versões de evaluate.ipynb."""
+-    commits = _git(dados, "log", "--all", "--format=%h", "--", "evaluate.ipynb").split()
++    versoes = _versoes_notebook(dados)
+     barras = re.compile(r"(Running Query Engine|Evaluating):\s+\d+%\|[^|]*\|\s*\d+/\d+ \[(\d\d:\d\d(?::\d\d)?)<")
+     achados = []
+-    for c in commits:
+-        try:
+-            texto = _git(dados, "show", f"{c}:evaluate.ipynb")
+-        except subprocess.CalledProcessError:
++    for c, texto in versoes:
++        if texto is None:
+             continue
+         achados += [(c, m.group(1), m.group(2)) for m in barras.finditer(texto) if m.group(2) != "00:00"]
+     with open(dados / MODELOS["ds8"], encoding="utf-8") as f:
+         colunas = next(csv.reader(f))
+-    return {"commits_examinados": len(commits), "barras_com_tempo": achados,
++    return {"commits_examinados": len(versoes), "barras_com_tempo": achados,
+             "colunas_de_tempo_no_csv": [c for c in colunas if re.search(r"time|lat|dur", c, re.I)]}
+ 
+ 
+@@ -338,7 +396,7 @@
+     res = {"referencias_sem_resposta": referencias_sem_resposta(ts),
+            "contextos_cortados": contextos_cortados(dados, ts),
+            "idioma": idioma(dados)}
+-    if (dados / ".git").exists():
++    if historico_disponivel(dados):
+         res["configuracao"] = configuracao(dados)
+         res["tempo"] = registros_de_tempo(dados)
+     if a.json:
