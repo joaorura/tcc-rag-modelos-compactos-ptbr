@@ -1,4 +1,4 @@
---- a/scripts/relevancia_sem_zeros.py (anchovy (TCC)@89d15f2 + árvore de trabalho (troca de semente ainda não commitada no repositório do TCC))
+--- a/scripts/relevancia_sem_zeros.py (anchovy (TCC)@7aec61d)
 +++ b/scripts/relevancia_sem_zeros.py
 @@ -8,10 +8,10 @@
  menor de perguntas; reamostrar a pergunta preserva a dependência entre as amostras dela).

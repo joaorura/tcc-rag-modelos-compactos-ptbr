@@ -2825,7 +2825,7 @@
   {
    "destino": "scripts/relevancia_sem_zeros.py",
    "origem": "anchovy (TCC)",
-   "commit": "89d15f2 + árvore de trabalho (troca de semente ainda não commitada no repositório do TCC)",
+   "commit": "7aec61d",
    "caminho_origem": "scripts/relevancia_sem_zeros.py",
    "sha256_origem": "acea0401d9465032fc5512727c67952adac5394bd95e9d0502affd861e99fe65",
    "sha256_destino": "7254f94cc0da814238463a15ac07ffbefcbec548c06ad30e1f70d878afdf8c15",
