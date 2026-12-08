@@ -2815,22 +2815,25 @@
    "commit": "89d15f2",
    "caminho_origem": "scripts/calcular_numeros_tcc.py",
    "sha256_origem": "c52a1aef3ea0e8c39dc0d5910f2576a12c57795fb002547d7b0f73decbab0e30",
-   "sha256_destino": "04ef48f7b118438897993a5f9b29406fe2a4e89b2bebfb0cf240a4b6f3d40cac",
+   "sha256_destino": "acb92bfc2e2e4d94bc1af10e55f86a39fc7a0f32fea8958218fb7682803ef7f8",
    "patch": "proveniencia/patches/calcular_numeros_tcc.diff",
    "ajustes": [
-    "P1"
+    "P1",
+    "P5"
    ]
   },
   {
    "destino": "scripts/relevancia_sem_zeros.py",
    "origem": "anchovy (TCC)",
-   "commit": "89d15f2",
+   "commit": "89d15f2 + árvore de trabalho (troca de semente ainda não commitada no repositório do TCC)",
    "caminho_origem": "scripts/relevancia_sem_zeros.py",
-   "sha256_origem": "8214c52a52572616820f9de1b0997c381a069af0989b3a2b6d7e5da306eb19b9",
-   "sha256_destino": "e4ea70b0728c855445a6e46c4600b9170130ec2ac958173264c9bb8f60d90eec",
+   "sha256_origem": "acea0401d9465032fc5512727c67952adac5394bd95e9d0502affd861e99fe65",
+   "sha256_destino": "7254f94cc0da814238463a15ac07ffbefcbec548c06ad30e1f70d878afdf8c15",
    "patch": "proveniencia/patches/relevancia_sem_zeros.diff",
    "ajustes": [
-    "P1"
+    "P1",
+    "P5",
+    "P6"
    ]
   },
   {
@@ -2962,7 +2965,7 @@
   },
   {
    "destino": "README.md",
-   "sha256": "5dad9eeab346b06247b88585fc3d49339d95cbee3bea219b97c639d27a8443e5",
+   "sha256": "b61ffb61ececc56ae44c59f464d5352149e1ca52fa94f5748bb1f3610e2cfe8d",
    "descricao": ""
   },
   {
@@ -3042,7 +3045,7 @@
   },
   {
    "destino": "tests/test_reproducao.py",
-   "sha256": "08d2b12196e02309bdb2334323995cf31a8f431d6745d19bff1c5bd4c5ea079b",
+   "sha256": "3188f877e5ed42bca5757908479b049975c9379b264d8eb55af40cb6757504d8",
    "descricao": ""
   },
   {
@@ -3052,7 +3055,7 @@
   },
   {
    "destino": "resultados/relevancia_sem_zeros.txt",
-   "sha256": "31fc3a02b7e7abe69bedbf945d871061e2caf18535a4cc824ece164d770e3d55",
+   "sha256": "6b2cd045c563746608a9baa41449fe90fa68df796b89bca546b888693d0cbf96",
    "descricao": "zeros da relevância e IC sem as amostras zeradas"
   },
   {
@@ -3084,6 +3087,46 @@
    "destino": "resultados/trechos_vs_indice.txt",
    "sha256": "5c678ef88da7335b6af5d0fc49c7193f720fdf53aaf87a3a429a355eb1a802de",
    "descricao": "trechos recuperados x índice de referência"
+  },
+  {
+   "destino": "scripts/ordem_sem_degeneradas.py",
+   "sha256": "6289ce1d3fe0fadfc1bcf265906533a0bb2edb6390e1c91dbefeaf2e995ee946",
+   "descricao": "ordem do ranking (média das 14 métricas) sem as 27 e sem as 56 amostras degeneradas (Seção 4.1.1)"
+  },
+  {
+   "destino": "scripts/concordancia_entre_rodadas.py",
+   "sha256": "918e31a26a0021a0145282ba56e3c14dfc6ec6a5d8623bd968e8dfca4e21f176",
+   "descricao": "coincidência por amostra entre rodadas de 2025 e variação da precisão do contexto (Seção 3.7.4)"
+  },
+  {
+   "destino": "scripts/contar_paginas_indice.py",
+   "sha256": "ee26b90c5c0227f65545d5c3998751c18977b48bfa18036a40fe4c88e88d8303",
+   "descricao": "57 das 58 páginas com texto no índice de referência (Seção 3.5.1)"
+  },
+  {
+   "destino": "tests/test_ordem_e_concordancia.py",
+   "sha256": "dc8b8f0f88c818dee062d2f78c71b7c6aaa411910d3b02177c7e77a72a2eb271",
+   "descricao": "testes da ordem sem as degeneradas e da coincidência entre rodadas"
+  },
+  {
+   "destino": "tests/test_paginas_indice.py",
+   "sha256": "f2ae5266542c66c5263aad2774ef86b967526a394f19d2307f9ed07d2896b086",
+   "descricao": "teste das páginas com texto do índice"
+  },
+  {
+   "destino": "resultados/ordem_sem_degeneradas.txt",
+   "sha256": "0f408cc8d7f0bdf2ee84bdcd7338308dd2b3e1e514b7092a36c5f76092e4ac42",
+   "descricao": "saída congelada de ordem_sem_degeneradas.py"
+  },
+  {
+   "destino": "resultados/concordancia_entre_rodadas.txt",
+   "sha256": "781ed52ad77a8f57f2336cc17c63ea2d869157136d56177dab51dd104cc77dfd",
+   "descricao": "saída congelada de concordancia_entre_rodadas.py"
+  },
+  {
+   "destino": "resultados/paginas_indice.txt",
+   "sha256": "a9c0a184f8a91c589383c43d888a6326876f119124a9d6246c1cea86c3a55769",
+   "descricao": "saída congelada de contar_paginas_indice.py"
   }
  ]
 }

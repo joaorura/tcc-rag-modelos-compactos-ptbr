@@ -25,7 +25,7 @@ import numpy as np
 import pandas as pd
 
 DADOS = Path(os.environ.get("RAG_EVAL_DIR", Path(__file__).resolve().parents[1] / "dados"))
-SEMENTE = 1
+SEMENTE = 20261022  # a mesma do bootstrap do Capítulo 4 (calcular_numeros_tcc.py)
 REAMOSTRAGENS = 10000
 # (chave, nome no texto, sufixo do CSV)
 MODELOS = [
@@ -37,6 +37,16 @@ MODELOS = [
     ("ds15", "DeepSeek-R1 1.5B", "deepseek-r1-1.5b"),
 ]
 NOMES = {k: nome for k, nome, _ in MODELOS}
+
+
+def rotulo_dados(dados: Path) -> str:
+    """Caminho impresso na saída: relativo à raiz do repositório quando está dentro dela; fora dela, só o nome da pasta."""
+    raiz = Path(__file__).resolve().parents[1]
+    absoluto = Path(os.path.abspath(dados))
+    try:
+        return absoluto.relative_to(raiz).as_posix()
+    except ValueError:
+        return absoluto.name
 
 
 def carregar(dados: Path | None = None):
@@ -111,7 +121,7 @@ def ic_sem_zeros(ar: pd.DataFrame, perguntas: list[str]) -> dict[str, tuple[floa
 def main() -> None:
     ar, perguntas = carregar()
     n = len(ar)
-    print(f"dados: {DADOS} | amostras: {n} | perguntas distintas: {len(set(perguntas))} | "
+    print(f"dados: {rotulo_dados(DADOS)} | amostras: {n} | perguntas distintas: {len(set(perguntas))} | "
           f"semente {SEMENTE}, {REAMOSTRAGENS} reamostragens")
     print("\nZeros da relevância da resposta por modelo:")
     for k, z in zeros_por_modelo(ar).items():

@@ -97,12 +97,12 @@ O Llama 3.2 3B não tem arquivos parciais, o que concorda com o Apêndice B ("N�
 
 ## Scripts e testes (cópias com ajuste mínimo)
 
-Copiados do repositório do TCC e ajustados só nos caminhos de dados, na saída das figuras, no uso dos instantâneos no lugar do histórico git e na variável `TCC_DIR`. A lógica de cálculo não mudou; cada diferença está em `proveniencia/patches/*.diff`.
+Copiados do repositório do TCC e ajustados só nos caminhos de dados, na saída das figuras, no uso dos instantâneos no lugar do histórico git e na variável `TCC_DIR`. A lógica de cálculo não mudou (a única exceção é a semente de `relevancia_sem_zeros.py`, P6); cada diferença está em `proveniencia/patches/*.diff`.
 
 | arquivo | ajustes | SHA-256 de origem | SHA-256 do arquivo aqui |
 |---|---|---|---|
-| `scripts/calcular_numeros_tcc.py` | P1 (`proveniencia/patches/calcular_numeros_tcc.diff`) | `c52a1aef3ea0e8c39dc0d5910f2576a12c57795fb002547d7b0f73decbab0e30` | `04ef48f7b118438897993a5f9b29406fe2a4e89b2bebfb0cf240a4b6f3d40cac` |
-| `scripts/relevancia_sem_zeros.py` | P1 (`proveniencia/patches/relevancia_sem_zeros.diff`) | `8214c52a52572616820f9de1b0997c381a069af0989b3a2b6d7e5da306eb19b9` | `e4ea70b0728c855445a6e46c4600b9170130ec2ac958173264c9bb8f60d90eec` |
+| `scripts/calcular_numeros_tcc.py` | P1, P5 (`proveniencia/patches/calcular_numeros_tcc.diff`) | `c52a1aef3ea0e8c39dc0d5910f2576a12c57795fb002547d7b0f73decbab0e30` | `acb92bfc2e2e4d94bc1af10e55f86a39fc7a0f32fea8958218fb7682803ef7f8` |
+| `scripts/relevancia_sem_zeros.py` | P1, P5, P6 (`proveniencia/patches/relevancia_sem_zeros.diff`) | `acea0401d9465032fc5512727c67952adac5394bd95e9d0502affd861e99fe65` | `7254f94cc0da814238463a15ac07ffbefcbec548c06ad30e1f70d878afdf8c15` |
 | `scripts/gerar_figuras_rag.py` | P1, P2 (`proveniencia/patches/gerar_figuras_rag.diff`) | `6d1c6db119f9cae0237533855970416ed280c3bb57bf8fcd1d26f919f5709271` | `0e0b3048da3e5d87cac7ed620dd66d43bac5e2adb78fda4a126ff2d32251fcfa` |
 | `scripts/recontar_amostras.py` | P1, P3 (`proveniencia/patches/recontar_amostras.diff`) | `cb0af80271fe11798ae1c8f4d49ac991a185ed4e539f71ff2ac1584f921e11e5` | `14bca03a2a731c750293b2c00fa9b65a2c7dd2e14ff4560e6eb56f4f28e78189` |
 | `scripts/gerar_tabelas.py` | P4 (`proveniencia/patches/gerar_tabelas.diff`) | `88f9c492539b919cae74a649f8c0bca13054d1ed25e1dac06ce1c2be67da6b9d` | `5e8e4ba21b006b1b44e37aec7380793b71b33361ea719824eb447b3d6a190f94` |
@@ -110,7 +110,7 @@ Copiados do repositório do TCC e ajustados só nos caminhos de dados, na saída
 | `tests/test_recontar_amostras.py` | P3, P4 (`proveniencia/patches/test_recontar_amostras.diff`) | `f8a99aa1d8a6b1bd9552d5d03c1bad3c4b15e99c975b84d99d937de54027b22f` | `ea69a17b1af0f351d0f6e4bf4e77d422f361c2c20fc298de5eb04735824a03ae` |
 | `tests/test_gerar_tabelas.py` | P4 (`proveniencia/patches/test_gerar_tabelas.diff`) | `a8628ea453a546a328058717a6a89a4039711d0770559cc3ff027e547c86ecd1` | `b4fd21dc4249222af757c461db3c5a2143fe020a2d67be00c7f23e8d00ccc2b0` |
 
-Ajustes: **P1** caminho padrão dos dados vira `<raiz>/dados` (a variável `RAG_EVAL_DIR` continua valendo); **P2** saída padrão das figuras vira `resultados/figuras`; **P3** `recontar_amostras.py` lê os instantâneos de `proveniencia/` no lugar de `git show` no `rag_eval` (com `RECONTAR_HISTORICO=git` volta ao histórico); **P4** `TCC_DIR` nos testes e em `gerar_tabelas.py --comparar`, com a pasta `tcc/` como padrão (ausente: os testes ancorados no texto são pulados); **P5** o `meta.dados` do JSON congelado guarda o caminho relativo `dados`, e o teste ignora essa chave. Nos `.diff`, o caminho local do autor (`/home/.../rag_eval`) aparece mascarado como `<caminho-local>/rag_eval`; fora isso o diff é exatamente o ajuste.
+Ajustes: **P1** caminho padrão dos dados vira `<raiz>/dados` (a variável `RAG_EVAL_DIR` continua valendo); **P2** saída padrão das figuras vira `resultados/figuras`; **P3** `recontar_amostras.py` lê os instantâneos de `proveniencia/` no lugar de `git show` no `rag_eval` (com `RECONTAR_HISTORICO=git` volta ao histórico); **P4** `TCC_DIR` nos testes e em `gerar_tabelas.py --comparar`, com a pasta `tcc/` como padrão (ausente: os testes ancorados no texto são pulados); **P5** `meta.dados` (JSON) grava o caminho de dados relativo à raiz do repositório (`dados`), ou só o nome da pasta quando ela está fora, em vez do caminho absoluto, e o teste confere isso; **P6** `relevancia_sem_zeros.py` usa a semente do *bootstrap* do Capítulo 4 (20261022, que antes era 1) e imprime o caminho dos dados no mesmo formato relativo; a mesma troca de semente foi feita no repositório do TCC, ainda sem commit (por isso a origem de `scripts/relevancia_sem_zeros.py` é a árvore de trabalho, e o commit e o SHA-256 de origem passam a valer quando esse commit existir). Nos `.diff`, o caminho local do autor (`/home/.../rag_eval`) aparece mascarado como `<caminho-local>/rag_eval`; fora isso o diff é exatamente o ajuste.
 
 Figuras de `resultados/figuras/` (3 PNGs usados no texto): bytes idênticos aos de `TCC/Cap04/` no commit de congelamento do TCC.
 
@@ -138,10 +138,15 @@ Escritos para este repositório (não existem nas origens):
 | `scripts/contar_classificacao_testset.py` |  |
 | `scripts/imprimir_tabelas.py` |  |
 | `scripts/trechos_vs_indice.py` |  |
+| `scripts/ordem_sem_degeneradas.py` | ordem do ranking (média das 14 métricas) sem as 27 e sem as 56 amostras degeneradas (Seção 4.1.1) |
+| `scripts/concordancia_entre_rodadas.py` | coincidência por amostra entre rodadas de 2025 e variação da precisão do contexto (Seção 3.7.4) |
+| `scripts/contar_paginas_indice.py` | 57 das 58 páginas com texto no índice de referência (Seção 3.5.1) |
 | `tests/test_classificacao_testset.py` |  |
 | `tests/test_corpus.py` |  |
 | `tests/test_proveniencia.py` |  |
 | `tests/test_reproducao.py` |  |
+| `tests/test_ordem_e_concordancia.py` | testes da ordem sem as degeneradas e da coincidência entre rodadas |
+| `tests/test_paginas_indice.py` | teste das páginas com texto do índice |
 | `resultados/numeros_tcc.json` | recálculo congelado de todos os números do Capítulo 4, da Conclusão e do Resumo |
 | `resultados/relevancia_sem_zeros.txt` | zeros da relevância e IC sem as amostras zeradas |
 | `resultados/recontagem.json` | saída de recontar_amostras.py --json (instantâneos) |
@@ -150,12 +155,15 @@ Escritos para este repositório (não existem nas origens):
 | `resultados/tabelas/tabela_4_3_idioma.md` | tabela do Capítulo 4 em Markdown |
 | `resultados/contagem_classificacao_testset.txt` | recontagem da Seção 3.5 |
 | `resultados/trechos_vs_indice.txt` | trechos recuperados x índice de referência |
+| `resultados/ordem_sem_degeneradas.txt` | saída congelada de ordem_sem_degeneradas.py |
+| `resultados/concordancia_entre_rodadas.txt` | saída congelada de concordancia_entre_rodadas.py |
+| `resultados/paginas_indice.txt` | saída congelada de contar_paginas_indice.py |
 
 ## Evidência de equivalência (teste diferencial)
 
 Na montagem, cada recálculo foi feito duas vezes e comparado:
 
 - `calcular_numeros_tcc.py`: script original do TCC contra o `rag_eval` x script deste repositório contra `dados/`: JSON idêntico (exceto `meta.dados`): **True**; idêntico ao recálculo-base do plano: **True**.
-- `relevancia_sem_zeros.py`: saída idêntica (exceto a linha do caminho): **True**.
+- `relevancia_sem_zeros.py`: na montagem, saída idêntica à do original (exceto a linha do caminho); depois da troca de semente (P6), refeita nos dois lados (a deste repositório sobre `dados/`, a do repositório do TCC sobre o `rag_eval`): idêntica, exceto a linha do caminho. As conclusões (3 dos 4 compactos sem se distinguir do GPT-4o-mini, o DeepSeek-R1 8B acima) não mudam com a semente.
 - `recontar_amostras.py --json`: original lendo o git do `rag_eval` x esta versão lendo o git x esta versão lendo os instantâneos, idênticos: **True** (SHA-256 da saída: `929d1af605ebe5b8b43159a298f4cc12b635e3634508bc60fb3d926b3ffbf391`); saída em texto idêntica: **True**.
 

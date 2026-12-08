@@ -3,7 +3,8 @@
 ``resultados/numeros_tcc.json`` guarda todos os números do Capítulo 4, da Conclusão e do Resumo do TCC. Este
 teste recalcula tudo com ``scripts/calcular_numeros_tcc.py`` (bootstrap pareado por pergunta, 10.000
 reamostragens, semente 20261022) e compara: inteiros e textos exatos, reais com tolerância de 1e-9, ignorando
-``meta.dados`` (caminho absoluto no momento do cálculo; no JSON congelado é o relativo ``dados``).
+``meta.dados`` só no cotejo geral; o teste dedicado confere que o caminho gravado é relativo (``dados``), nunca
+absoluto, também quando se aponta para uma pasta de dados fora do repositório.
 """
 from __future__ import annotations
 
@@ -80,6 +81,13 @@ def test_json_congelado_tem_o_tamanho_do_estudo(congelado):
     assert congelado["canonico"]["ordem_media14"] == ["gpt", "l3b", "mix", "ds8", "l1b", "ds15"]
 
 
+def test_meta_dados_e_relativo(recalculo, tmp_path):
+    assert recalculo["meta"]["dados"] == "dados"
+    assert CALC.rotulo_dados(RAIZ / "dados") == "dados"
+    assert CALC.rotulo_dados(tmp_path / "rag_eval") == "rag_eval"      # fora do repositório: só o nome da pasta
+    assert not os.path.isabs(CALC.rotulo_dados(tmp_path / "rag_eval"))
+
+
 def test_tabelas_markdown_iguais_as_congeladas(congelado):
     gerado = IMPR.gerar(congelado)
     for nome, texto in gerado.items():
@@ -90,7 +98,10 @@ def test_relevancia_sem_zeros_igual_a_saida_congelada(capsys):
     REL.main()
     obtido = capsys.readouterr().out.splitlines()
     esperado = (RES / "relevancia_sem_zeros.txt").read_text(encoding="utf-8").splitlines()
-    assert obtido[1:] == esperado[1:]   # a primeira linha traz o caminho dos dados
+    if DADOS != RAIZ / "dados":
+        obtido, esperado = obtido[1:], esperado[1:]   # a primeira linha traz o nome da pasta de dados
+    assert obtido == esperado
+    assert esperado[0].startswith("dados: dados |") and f"semente {CALC.SEED}" in esperado[0]   # a do bootstrap do Cap. 4
 
 
 def test_recontagem_igual_a_congelada(capsys):

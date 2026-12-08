@@ -70,6 +70,16 @@ COMPACT = ["l3b", "ds8", "l1b", "ds15"]
 REFS = ["gpt", "mix"]
 
 
+def rotulo_dados(dados):
+    """Caminho gravado em ``meta.dados``: relativo à raiz do repositório quando está dentro dela
+    (``dados``); fora dela, só o nome da pasta, para o JSON não registrar o caminho da máquina."""
+    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    absoluto = os.path.abspath(dados)
+    if os.path.commonpath([raiz, absoluto]) == raiz:
+        return os.path.relpath(absoluto, raiz).replace(os.sep, "/")
+    return os.path.basename(absoluto.rstrip(os.sep))
+
+
 def r4(x):
     return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), 4)
 
@@ -954,7 +964,7 @@ def calcular(dados):
     canonico = calcular_canonico(D, analise)
     contagens = calcular_contagens(D)
     langdetect_ok = lang_detector("teste de idioma") is not None
-    meta = {"dados": os.path.abspath(dados), "B": B, "SEED": SEED, "n_amostras": n,
+    meta = {"dados": rotulo_dados(dados), "B": B, "SEED": SEED, "n_amostras": n,
             "n_perguntas_distintas": int(cluster.max()) + 1, "langdetect": langdetect_ok,
             "modelos": {k: nome for k, nome, _ in MODELS}}
     return {"meta": meta, "analise": analise, "canonico": canonico, "contagens": contagens}

@@ -1,0 +1,20 @@
+context_precision nas 131 amostras com trechos idênticos nas cinco rodadas de 2025 (coincidência: |a - b| <= 1e-06)
+média por rodada:
+  Llama 3.2 3B       0.5878
+  Mixtral 8x7B       0.6031
+  DeepSeek-R1 8B     0.5878
+  Llama 3.2 1B       0.6183
+  DeepSeek-R1 1.5B   0.5992
+  faixa: 0.588 a 0.618
+coincidência por amostra entre pares de rodadas:
+  Llama 3.2 3B x Mixtral 8x7B: 123 de 131 (0.939)
+  Llama 3.2 3B x DeepSeek-R1 8B: 123 de 131 (0.939)
+  Llama 3.2 3B x Llama 3.2 1B: 118 de 131 (0.901)
+  Llama 3.2 3B x DeepSeek-R1 1.5B: 123 de 131 (0.939)
+  Mixtral 8x7B x DeepSeek-R1 8B: 124 de 131 (0.947)
+  Mixtral 8x7B x Llama 3.2 1B: 119 de 131 (0.908)
+  Mixtral 8x7B x DeepSeek-R1 1.5B: 123 de 131 (0.939)
+  DeepSeek-R1 8B x Llama 3.2 1B: 124 de 131 (0.947)
+  DeepSeek-R1 8B x DeepSeek-R1 1.5B: 124 de 131 (0.947)
+  Llama 3.2 1B x DeepSeek-R1 1.5B: 119 de 131 (0.908)
+  faixa: 0.901 a 0.947

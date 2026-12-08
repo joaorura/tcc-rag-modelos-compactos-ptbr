@@ -1,0 +1,27 @@
+degeneradas: soma dos contextos < 60 caracteres = 27; critério amplo = 56
+
+todas as amostras (n=132):
+  1. GPT-4o-mini        0.5315
+  2. Llama 3.2 3B       0.4489
+  3. Mixtral 8x7B       0.4457
+  4. DeepSeek-R1 8B     0.4375
+  5. Llama 3.2 1B       0.4208
+  6. DeepSeek-R1 1.5B   0.3464
+
+sem as 27 (n=105):
+  1. GPT-4o-mini        0.5511
+  2. Llama 3.2 3B       0.4655
+  3. Mixtral 8x7B       0.4643
+  4. DeepSeek-R1 8B     0.4580
+  5. Llama 3.2 1B       0.4340
+  6. DeepSeek-R1 1.5B   0.3620
+  ordem igual à de todas as amostras
+
+sem as 56 (n=76):
+  1. GPT-4o-mini        0.5705
+  2. Mixtral 8x7B       0.4914
+  3. Llama 3.2 3B       0.4894
+  4. DeepSeek-R1 8B     0.4823
+  5. Llama 3.2 1B       0.4467
+  6. DeepSeek-R1 1.5B   0.3742
+  posições trocadas: Llama 3.2 3B, Mixtral 8x7B
