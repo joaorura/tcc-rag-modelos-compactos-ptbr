@@ -1,0 +1,30 @@
+tcc-rag-modelos-compactos-ptbr
+Copyright 2026 João Messias Lima Pereira
+
+Este produto inclui cópias modificadas de arquivos do RAGAS (Retrieval Augmented Generation Assessment),
+licenciado sob a Apache License 2.0:
+
+  RAGAS, versões 0.2.2 e 0.2.3 (https://github.com/explodinggradients/ragas; tag v0.2.3 também em
+  https://github.com/vibrantlabsai/ragas/tree/v0.2.3).
+  Copyright dos autores do RAGAS. O texto da Apache License 2.0 está no arquivo LICENSE.
+
+Arquivos modificados, todos em pipeline/ragas_custom_2/ (as modificações foram aplicadas na hora da execução, por
+sobrescrita dos arquivos homônimos instalados da biblioteca; o que foi alterado em cada um está descrito na
+Tabela A.1 e no texto do Apêndice A do TCC):
+
+  1. utils.py
+  2. prompt/pydantic_prompt.py
+  3. prompt/mixin.py
+  4. llms/base.py
+  5. metrics/base.py
+  6. integrations/llama_index.py
+  7. testset/synthesizers/generate.py
+  8. dataset_schema.py
+  9. testset/transforms/splitters/headline.py
+
+As duas reescritas anteriores dessas adaptações, mantidas só como registro em pipeline/historico/ragas_custom/
+e pipeline/historico/ragas_custom_3/, também são derivadas do RAGAS e seguem a mesma licença.
+
+Os arquivos copiados foram mantidos byte a byte como estavam no repositório de desenvolvimento (sem
+cabeçalho de aviso de modificação), para preservar a fidelidade com o que foi executado; o registro das
+modificações é este aviso e o Apêndice A do TCC.

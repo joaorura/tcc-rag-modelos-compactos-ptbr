@@ -1,0 +1,8 @@
+# PDFs do corpus baixados por corpus/baixar_corpus.py (não são redistribuídos aqui)
+corpus/pdfs/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.env
+.env*
+saida/

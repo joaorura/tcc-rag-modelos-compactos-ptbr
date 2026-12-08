@@ -1,0 +1,3 @@
+# bytes idênticos em qualquer clone: os CSVs e notebooks foram gerados no Windows (fim de linha CRLF em parte
+# deles) e o SHA256SUMS precisa conferir depois de clonar em qualquer sistema.
+* -text

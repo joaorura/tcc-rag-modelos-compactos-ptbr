@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Se usar estes dados ou código, cite o TCC."
+title: "Avaliação de LLMs Compactos em RAG Técnico em Português (dados, código e análises)"
+type: dataset
+authors:
+  - family-names: "Pereira"
+    given-names: "João Messias Lima"
+    affiliation: "Instituto de Computação, Universidade Federal de Alagoas (IC/UFAL)"
+repository-code: "https://github.com/joaorura/tcc-rag-modelos-compactos-ptbr"
+license: Apache-2.0
+keywords:
+  - RAG
+  - LLM
+  - small language models
+  - RAGAS
+  - português
+preferred-citation:
+  type: thesis
+  thesis-type: "Trabalho de Conclusão de Curso"
+  title: "Avaliação de LLMs Compactos em RAG Técnico em Português"
+  authors:
+    - family-names: "Pereira"
+      given-names: "João Messias Lima"
+  year: 2026
+  institution:
+    name: "Universidade Federal de Alagoas, Instituto de Computação"
