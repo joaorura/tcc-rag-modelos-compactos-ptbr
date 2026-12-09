@@ -9,7 +9,7 @@ Os hashes de commit são informação, não endereço: o histórico do `rag_eval
 
 ## Dados do experimento
 
-Copiados sem alteração (SHA-256 de origem = destino), do commit de congelamento do `rag_eval`. Conferido: o conteúdo de `git show` é igual ao da árvore de trabalho. Os caminhos `c:\Users\...` dentro de `dados/persist/` e dos notebooks foram mantidos por fidelidade à origem.
+Copiados sem alteração (SHA-256 de origem = destino), do commit de congelamento do `rag_eval`. Conferido: o conteúdo de `git show` é igual ao da árvore de trabalho. Os caminhos `c:\Users\...` (com o nome de usuário do sistema Windows) dentro de `dados/persist/` e dos notebooks foram mantidos por fidelidade à origem. O mesmo vale para os caminhos `d:\GitHub\rag_eval\data\...` (16 ocorrências em 16 linhas), que aparecem em 8 linhas de `dados/result_gpt4omini_deepseek-r1-1.5b.csv` (7) e `dados/result_gpt4omini_deepseek-r1-8b.csv` (1) e em 8 linhas de 5 CSVs parciais de `proveniencia/` (`07-deepseek-r1-1.5b_2025-02-02/parciais/` lotes 1, 2, 4 e 5; `06-deepseek-r1-8b_2025-01-28_a_2025-02-02/parciais/` lote 3); os CSVs não foram alterados (SHA-256 de origem = destino).
 
 | arquivo no repositório | caminho de origem | SHA-256 |
 |---|---|---|
@@ -63,6 +63,8 @@ Cada pasta de `proveniencia/<rodada>/<data>_<hash>/` guarda o estado dos arquivo
 | 07-deepseek-r1-1.5b_2025-02-02 | `7f22ef7` | 2025-02-02 22:46:11 -0300 | up |
 
 `proveniencia/evaluate_todas_as_versoes/` guarda as 22 versões de `evaluate.ipynb` do histórico (`git log --all`), que `scripts/recontar_amostras.py` varre à procura de registros de tempo e VRAM (não há). O mapa `evaluate_por_commit` do manifesto diz qual versão vale em cada commit citado.
+
+**Workers do lote 3 do DeepSeek-R1 8B (Tabela B.2, nota (a)).** `scripts/recontar_amostras.py` associa cada CSV parcial ao caderno do *commit em que o arquivo foi adicionado*; o `result_gpt4omini_deepseek-r1-8b_3.csv` entrou no histórico em `5ead925` (`index_csv` 5, `max_workers` 2), de modo que a linha `4. lotes deepseek-r1-8b` imprime `3:27 (5ead925 t=600 w=2)`. O caderno que de fato gerou o lote 3 é o de `021ff39` (`index_csv` 3, `max_workers` 1; `proveniencia/evaluate_todas_as_versoes/2025-01-28_1124_021ff39.ipynb`), que é o que a nota (a) do TCC (1 *worker* no lote 3, 2 nos lotes 4 e 5) registra; o mesmo script do repositório do TCC (`scripts/recontar_amostras.py`, `89d15f2`) tem essa mesma lógica e saída. A saída foi mantida sem alteração (o rótulo é uma heurística de exibição; um ajuste mudaria o JSON de `resultados/recontagem.json` e o teste diferencial acima), e as linhas `4. notebook 021ff39` e `4. notebook 5ead925` da mesma saída trazem os valores que sustentam o TCC.
 
 ### Arquivos parciais (lotes)
 

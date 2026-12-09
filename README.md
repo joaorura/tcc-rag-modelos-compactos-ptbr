@@ -4,7 +4,7 @@ Dados, código e análises do TCC **"Avaliação de LLMs Compactos em RAG Técni
 
 ## 1. O que é
 
-O estudo verifica se é viável usar modelos de linguagem compactos (1 a 8 bilhões de parâmetros) como geradores de respostas técnicas em português em um sistema RAG (*Retrieval-Augmented Generation*). Examina três dimensões: o desempenho nas métricas em relação a modelos de referência, o idioma das respostas e a execução local em unidade de processamento gráfico (GPU) de consumo de 6 GB. Seis modelos geradores rodam no mesmo *pipeline*. Quatro são compactos: o Llama 3.2 1B e o Llama 3.2 3B, executados via API em nuvem (para que as rodadas terminassem mais rápido que na execução local), e as versões destiladas do DeepSeek-R1 de 1,5 e de 8 bilhões de parâmetros, executadas localmente no Ollama com quantização Q4_K_M; a execução local, com seus registros de memória de vídeo e de tempo por resposta, é a dos dois DeepSeek-R1. Os de referência são o GPT-4o-mini e o Mixtral 8x7B. A avaliação usa 132 amostras (128 perguntas distintas) geradas automaticamente a partir de 16 PDFs e 17 métricas do RAGAS 0.2.3, com o GPT-4o-mini como juiz.
+O estudo verifica se é viável usar modelos de linguagem compactos (1 a 8 bilhões de parâmetros) como geradores de respostas técnicas em português em um sistema RAG (*Retrieval-Augmented Generation*). Examina três dimensões: o desempenho nas métricas em relação a modelos de referência, o idioma das respostas e a execução local em unidade de processamento gráfico (GPU) de consumo de 6 GB. Seis modelos geradores rodam no mesmo *pipeline*. Quatro são compactos: o Llama 3.2 1B e o Llama 3.2 3B, executados via API em nuvem (para que as rodadas terminassem mais rápido que na execução local), e as versões destiladas do DeepSeek-R1 de 1,5 e de 8 bilhões de parâmetros, executadas localmente no Ollama com quantização Q4_K_M; a execução local é a dos dois DeepSeek-R1, em condições apenas observadas (cerca de 5 GB de memória de vídeo e de 30 a 60 s por resposta no DeepSeek-R1 8B), sem registro em *log*. Os de referência são o GPT-4o-mini e o Mixtral 8x7B. A avaliação usa 132 amostras (128 perguntas distintas) geradas automaticamente a partir de 16 PDFs e 17 métricas do RAGAS 0.2.3, com o GPT-4o-mini como juiz.
 
 **O que este repositório permite:** recalcular, sem chamar nenhuma API, todos os números, tabelas e figuras do Capítulo 4 (e os da Conclusão, do Resumo e do Apêndice B) a partir dos resultados brutos dos seis modelos, e conferir de onde veio cada arquivo.
 
@@ -44,8 +44,10 @@ resultados/    saídas congeladas: números (JSON), tabelas em Markdown, figuras
 | Seção 3.5.1 (57 das 58 páginas com texto) | `dados/persist/docstore.json`, `resultados/paginas_indice.txt` | `python scripts/contar_paginas_indice.py` |
 | Referências sem resposta, contextos cortados, idioma, lotes (3.5, 4.1, Apêndice B) | `scripts/recontar_amostras.py` | `python scripts/recontar_amostras.py` |
 | Tabela B.1 (versões de *software*) | `pipeline/requirements/` | |
-| Tabela B.2 (*timeout*, *workers*, lotes) | `proveniencia/` (notebooks e CSVs parciais por rodada) | `python scripts/recontar_amostras.py` |
+| Tabela B.2 (*timeout*, *workers*, lotes) | `proveniencia/` (notebooks e CSVs parciais por rodada); leia a nota sobre os *workers* do DeepSeek-R1 8B logo abaixo da tabela | `python scripts/recontar_amostras.py` |
 | Apêndice B, último item (índice de referência) | `dados/persist/` | `python scripts/trechos_vs_indice.py` |
+
+**Nota sobre a Tabela B.2 (*workers* do DeepSeek-R1 8B).** A linha `4. lotes deepseek-r1-8b` da saída de `scripts/recontar_amostras.py` mostra, por lote, o estado do caderno no *commit* em que o CSV parcial foi adicionado ao histórico; para o lote 3 isso dá `3:27 (5ead925 t=600 w=2)`. Esse rótulo é a data de entrada do arquivo, não o caderno que gerou o lote. A nota (a) da Tabela B.2 (1 *worker* no lote 3 e 2 nos lotes 4 e 5) corresponde às linhas `4. notebook 021ff39` (`index_csv` 3, `max_workers` 1) e `4. notebook 5ead925` (`index_csv` 5, `max_workers` 2) da mesma saída, e os cadernos estão em `proveniencia/06-deepseek-r1-8b_2025-01-28_a_2025-02-02/` (`2025-01-28_021ff39/` e `2025-02-02_5ead925/`, e `proveniencia/evaluate_todas_as_versoes/`). O *script* foi mantido sem alteração, porque é o mesmo do repositório do TCC e porque sua saída é a que sustenta os números publicados. Ver `PROVENIENCIA.md`.
 
 ## 4. Como reproduzir os números (sem API, cerca de 1 minuto)
 
@@ -124,13 +126,13 @@ Em 08/12/2026, 14 dos 16 arquivos ainda respondiam nas URLs registradas com o me
 | 12 | Registro dos valores de memória de vídeo da Figura 2.2 (o de 16 GB em FP16 é a conta de 8 bilhões x 2 bytes) | p. 16 e 29 | |
 | 13 | Inspeção sistemática das respostas (houve leitura exploratória de parte delas) | p. 25, 43 e 49 | as respostas inteiras, nos CSVs |
 | 14 | Taxa de falsos positivos dos críticos de segurança (não estimada) | p. 43 | `contagens.seguranca_gpt` e `harmfulness_por_modelo` em `resultados/numeros_tcc.json` |
-| 15 | Conferência da tradução dos *prompts* (só pontual) | p. 32 e 49 | |
+| 15 | Conferência da tradução dos *prompts* (só pontual) | p. 25, 32 e 48 | |
 
 ## 8. Proveniência
 
 Os arquivos foram exportados, por *script*, de instantâneos do repositório de desenvolvimento (`github.com/joaorura/rag_eval`, que depois passou a abrigar outros estudos) e do repositório de escrita do TCC. `PROVENIENCIA.md` diz, arquivo a arquivo, de que commit e de que caminho cada um veio, com os SHA-256 de origem e de destino; `proveniencia/manifesto.json` traz o mesmo em forma de máquina e `SHA256SUMS` permite conferir os arquivos de `dados/`, `proveniencia/`, `resultados/` e `corpus/` depois de clonar (`sha256sum -c SHA256SUMS`). Os hashes de commit são informação, não endereço.
 
-Os caminhos `c:\Users\...` que aparecem em `dados/persist/` e nos cadernos foram mantidos por fidelidade à origem.
+Os caminhos `c:\Users\...` (com o nome de usuário do sistema Windows) que aparecem em `dados/persist/` e nos cadernos, e os caminhos `d:\GitHub\rag_eval\data\...` que aparecem em 8 linhas de `dados/result_gpt4omini_deepseek-r1-1.5b.csv` (7) e `dados/result_gpt4omini_deepseek-r1-8b.csv` (1) e em 8 linhas de 5 CSVs parciais de `proveniencia/` (DeepSeek-R1 1.5B, lotes 1, 2, 4 e 5, e DeepSeek-R1 8B, lote 3), foram mantidos por fidelidade à origem; os CSVs não foram alterados.
 
 ## 9. Licenças
 
